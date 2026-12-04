@@ -5,51 +5,98 @@
 <meta name="theme-color" content="#100b19"><meta name="description" content="Central de garimpos de ofertas low ticket e lançamentos internacionais.">
 <title>Meus Garimpos | Central de Oportunidades</title>
 <style>
-:root{color-scheme:dark;--bg:#100b19;--surface:#1b1229;--border:#39264d;--purple:#bd70ff;--gold:#ffbf57;--text:#faf5ff;--muted:#b9aac9}
+:root{color-scheme:dark;--bg:#100b19;--surface:#1b1229;--border:#39264d;--purple:#bd70ff;--gold:#ffbf57;--text:#faf5ff;--muted:#b9aac9;--green:#3cbf7a}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(ellipse at 22% 46%,#251138 0,transparent 41%),radial-gradient(ellipse at 84% 37%,#281a19 0,transparent 39%),var(--bg);color:var(--text);min-height:100vh}
 a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}.container{max-width:1220px;margin:auto;padding:0 25px}
 header{border-bottom:1px solid #392b49;background:#0f0b17d9;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:82px}.logo{font-family:Georgia,serif;font-size:26px;font-weight:700;white-space:nowrap}.logo span{font-family:system-ui;color:#b66afa;margin-right:8px}.links{display:flex;gap:24px;align-items:center}.links a{font-size:14px;color:#ebdff4;white-space:nowrap}.links a:hover,.links a.active{color:var(--purple)}.search{background:#251a34;border:1px solid #59436b;border-radius:12px;color:white;padding:12px 15px;width:230px;min-width:0}
 .hero{text-align:center;padding:82px 0 52px}.gem{font-size:52px;filter:drop-shadow(0 0 18px #8d28e8)}h1{font-family:Georgia,serif;font-size:clamp(46px,6vw,78px);letter-spacing:-1.7px;line-height:1.1;margin:10px 0 14px}h1 span{color:var(--purple)}.hero p{color:#ddd4e7;font-size:clamp(16px,2vw,21px);max-width:720px;line-height:1.6;margin:0 auto}
 .categories{display:grid;grid-template-columns:1fr 1fr;gap:22px}.category{min-height:225px;padding:32px;display:flex;align-items:center;gap:24px;border-radius:24px;border:2px solid;transition:transform .2s,box-shadow .2s}.category:hover{transform:translateY(-4px)}.category.purple{background:linear-gradient(130deg,#32144cbb,#190f27);border-color:#963be4}.category.gold{background:linear-gradient(130deg,#442b0fc9,#1d1515);border-color:#eaa627}.category .symbol{font-size:40px;border-radius:18px;padding:17px;background:#ffffff16}.category h2{font-size:clamp(23px,3vw,34px);line-height:1.15;margin:0 0 10px}.category p{color:#dfd0e9;line-height:1.5;margin:0}.arrow{margin-left:auto;font-size:30px}.gold .arrow{color:var(--gold)}.purple .arrow{color:var(--purple)}
-.section-head{display:flex;gap:16px;align-items:center;justify-content:space-between;margin:64px 0 22px}.section-head h2{font-size:28px;margin:0}.section-head small{color:var(--muted)}.filters{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 20px}.filter{border:1px solid #52365e;background:#1f142c;color:#ddd1e9;border-radius:50px;padding:10px 18px}.filter.active{border-color:#bd70ff;background:#552574;color:white}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:65px}.item{background:linear-gradient(145deg,#261733,#160f22);border:1px solid #3a2a48;border-radius:18px;overflow:hidden;min-height:220px;padding:22px;display:flex;flex-direction:column;justify-content:space-between}.tag{display:inline-flex;align-self:start;font-size:12px;padding:7px 12px;border-radius:40px;background:#552575;color:#f1dcff;border:1px solid #8645c0}.tag.gold{background:#55380f;border-color:#b98527;color:#ffe5af}.item h3{font-size:21px;margin:22px 0 6px}.item p{color:var(--muted);margin:0 0 14px}.item .meta{font-size:12px;color:#ae9abc}.item a{display:inline-block;margin-top:15px;color:var(--purple);font-weight:600}.empty{grid-column:1/-1;border:1px dashed #604977;border-radius:18px;padding:45px;text-align:center;color:var(--muted)}footer{text-align:center;color:#8f7fa2;border-top:1px solid #30243c;padding:25px 0;font-size:13px}
+.section-head{display:flex;gap:16px;align-items:center;justify-content:space-between;margin:64px 0 22px}.section-head h2{font-size:28px;margin:0}.section-head small{color:var(--muted)}.filters{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 20px}.filter{border:1px solid #52365e;background:#1f142c;color:#ddd1e9;border-radius:50px;padding:10px 18px}.filter.active{border-color:#bd70ff;background:#552574;color:white}.filter[data-filter="afiliacao"].active{border-color:#3cbf7a;background:#1a5c3a;color:white}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:65px}.item{background:linear-gradient(145deg,#261733,#160f22);border:1px solid #3a2a48;border-radius:18px;overflow:hidden;min-height:220px;padding:22px;display:flex;flex-direction:column;justify-content:space-between}.tag{display:inline-flex;align-self:start;font-size:12px;padding:7px 12px;border-radius:40px;background:#552575;color:#f1dcff;border:1px solid #8645c0}.tag.gold{background:#55380f;border-color:#b98527;color:#ffe5af}.tag.green{background:#143d2a;border-color:#2f9d63;color:#b7f5d0}.item h3{font-size:21px;margin:22px 0 6px}.item p{color:var(--muted);margin:0 0 14px}.item .meta{font-size:12px;color:#ae9abc}.item a{display:inline-block;margin-top:15px;color:var(--purple);font-weight:600}.empty{grid-column:1/-1;border:1px dashed #604977;border-radius:18px;padding:45px;text-align:center;color:var(--muted)}footer{text-align:center;color:#8f7fa2;border-top:1px solid #30243c;padding:25px 0;font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.status{display:inline-flex;font-size:12px;padding:7px 12px;border-radius:40px;background:#2a2238;border:1px solid #5a4a6e;color:#e8dcf4}.cta{display:inline-flex;align-items:center;justify-content:center;margin-top:16px;padding:11px 16px;border-radius:12px;background:#1f7a4d;border:1px solid #3cbf7a;color:#eafff4!important;font-weight:700}.cta:hover{background:#25945c}.group{grid-column:1/-1;margin:8px 0 0;padding:4px 2px 10px;font-size:18px;font-weight:700;color:#b7f5d0;border-bottom:1px solid #2f9d63}
 @media(max-width:1050px){.nav{flex-wrap:wrap;padding:14px 0}.links{order:3;width:100%;justify-content:center;overflow:auto}.search{width:200px}}@media(max-width:730px){.hero{padding:56px 0 38px}.categories,.grid{grid-template-columns:1fr}.category{min-height:190px;padding:25px}.container{padding:0 18px}.search{width:100%;order:2}.logo{font-size:23px}.links{justify-content:flex-start;gap:18px;padding-bottom:4px}.section-head h2{font-size:24px}}
 .sync{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:20px}.sync select{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--border);padding:10px;border-radius:10px}.sync small{color:var(--muted)}.field{border-top:1px solid var(--border);padding:9px 0;overflow-wrap:anywhere;font-size:14px}.field span{display:block;color:var(--muted);font-size:11px;margin-bottom:4px}.field a{margin:0}.item{justify-content:flex-start}.item h3{overflow-wrap:anywhere}</style>
 </head>
 <body>
-<header><nav class="container nav" aria-label="Navegação principal"><a class="logo" href="#inicio"><span>💎</span>Meus Garimpos</a><div class="links"><a href="#inicio" class="active">Início</a><a href="#lowticket">Low Ticket</a><a href="#gringa">Lançamentos na Gringa</a><a href="#garimpos">Todos os garimpos</a></div><input id="search" class="search" type="search" placeholder="⌕ Buscar garimpo..." aria-label="Buscar garimpo"></nav></header>
+<header><nav class="container nav" aria-label="Navegação principal"><a class="logo" href="#inicio"><span>💎</span>Meus Garimpos</a><div class="links"><a href="#inicio" class="active">Início</a><a href="#lowticket">Low Ticket</a><a href="#gringa">Lançamentos na Gringa</a><a href="#afiliacao">Afiliação aberta</a><a href="#garimpos">Todos os garimpos</a></div><input id="search" class="search" type="search" placeholder="⌕ Buscar garimpo..." aria-label="Buscar garimpo"></nav></header>
 <main class="container"><section class="hero" id="inicio"><div class="gem" aria-hidden="true">💎</div><h1>Meus <span>Garimpos</span></h1><p>Uma central para organizar ofertas low ticket e oportunidades de lançamentos internacionais. Tudo em um só lugar.</p></section>
 <section class="categories" aria-label="Categorias"><a class="category purple" href="#lowticket" data-target="lowticket"><div class="symbol">🏷️</div><div><h2>Garimpos de<br>Low Ticket</h2><p>Ofertas acessíveis, ideias e oportunidades para analisar.</p></div><span class="arrow">›</span></a><a class="category gold" href="#gringa" data-target="gringa"><div class="symbol">🚀</div><div><h2>Lançamentos<br>na Gringa</h2><p>Eventos, produtores e programas de afiliação internacionais.</p></div><span class="arrow">›</span></a></section>
-<section id="garimpos"><div class="section-head"><h2>⚡ Garimpos cadastrados</h2><small id="count"></small></div><div class="filters"><button class="filter active" data-filter="todos">Todos</button><button class="filter" data-filter="lowticket" id="lowticket">Low Ticket</button><button class="filter" data-filter="gringa" id="gringa">Lançamentos na Gringa</button></div><div class="sync"><select id="tab-filter" aria-label="Filtrar por aba"></select><button class="filter" id="refresh">↻ Atualizar</button><small id="sync-status" role="status"></small></div><div id="list" class="grid" aria-live="polite"></div></section></main><footer>Meus Garimpos • Central de oportunidades</footer>
+<section id="garimpos"><div class="section-head"><h2>⚡ Garimpos cadastrados</h2><small id="count"></small></div><div class="filters"><button class="filter active" data-filter="todos">Todos</button><button class="filter" data-filter="lowticket" id="lowticket">Low Ticket</button><button class="filter" data-filter="gringa" id="gringa">Lançamentos na Gringa</button><button class="filter" data-filter="afiliacao" id="afiliacao">✅ Afiliação aberta</button></div><div class="sync"><select id="tab-filter" aria-label="Filtrar por aba"></select><button class="filter" id="refresh">↻ Atualizar</button><small id="sync-status" role="status"></small></div><div id="list" class="grid" aria-live="polite"></div></section></main><footer>Meus Garimpos • Central de oportunidades</footer>
 <script>
 const sources=[
-{tipo:'gringa',id:'1BAv8Frh7LrMzsR1xRcsVS5ygRSRS0Zb0eNGZ9ssp1VE',tabs:[['25/11/2026',297605507],['24/11/2026',1906729644],['23/11/2026',1622750462]]},
+{tipo:'afiliacao',id:'1BAv8Frh7LrMzsR1xRcsVS5ygRSRS0Zb0eNGZ9ssp1VE',tabs:[['Afiliação aberta',1883204323]]},
+{tipo:'gringa',id:'1BAv8Frh7LrMzsR1xRcsVS5ygRSRS0Zb0eNGZ9ssp1VE',tabs:[['04/12/2026',1025634759],['03/12/2026',1205688649],['02/12/2026',1151444395],['30/11/2026',259675396],['29/11/2026',1697512459],['28/11/2026',1012939663],['27/11/2026',1592608320],['26/11/2026',1862989250],['25/11/2026',297605507],['24/11/2026',1906729644],['23/11/2026',1622750462]]},
 {tipo:'lowticket',id:'1VtEyOIaYmF_Cvn_gEZmSCvLcx5H9AfwJQx5mlBTVXY0',tabs:[['Low ticket',1230539660],['Natal (sazonal)',1306481448],['Coreano',379453340]]}
 ];
 let garimpos=[],current='todos',loading=false,errors=[],seq=0;
-const list=document.querySelector('#list'),count=document.querySelector('#count'),search=document.querySelector('#search'),buttons=document.querySelectorAll('.filter'),status=document.querySelector('#sync-status'),tabs=document.querySelector('#tab-filter');
+const list=document.querySelector('#list'),count=document.querySelector('#count'),search=document.querySelector('#search'),buttons=document.querySelectorAll('.filter[data-filter]'),status=document.querySelector('#sync-status'),tabs=document.querySelector('#tab-filter');
+const NAME_KEYS=['Produtor/Programa','Produto','Evento','Produtor','Anunciante'];
+const SKIP_FIELDS=new Set(['Produto','Evento','Produtor','Anunciante','Produtor/Programa','Link de cadastro']);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function cellText(cell){if(!cell)return '';const f=cell.f,v=cell.v;if(f!=null&&String(f).trim()!=='')return String(f);if(v==null||v==='')return '';return String(v)}
+function findUrl(val){if(val==null||val==='')return '';const s=String(val).trim();if(/^https?:\/\/[^\s<>"']+$/i.test(s))return s;const m=String(val).match(/https?:\/\/[^\s<>"']+/i);return m?m[0]:''}
+function cellUrl(cell){if(!cell)return '';return findUrl(cell.v)||findUrl(cell.f)}
+function shortSection(s){const t=String(s||'');if(/n[aã]o informado/i.test(t))return 'Não informado';if(/sem marca/i.test(t))return 'Liberado sem marca';if(/liberado/i.test(t))return 'Liberado';return t||'Outros'}
+function isSectionTitle(name){return /liberado|n[aã]o informado|pode anunciar|sem marca|confirmar antes/i.test(name)}
+function sectionRank(s){const label=shortSection(s);return ['Liberado','Liberado sem marca','Não informado'].indexOf(label)+1||99}
+function firstFilled(fields,keys){for(const k of keys){const v=String(fields[k]||'').trim();if(v)return v}return ''}
+function parseRows(source,tab,data){
+const cols=data.table.cols.map(c=>c.label||'');
+const raw=(data.table.rows||[]).map(r=>{
+const cells=r.c||[],fields={},urls={};
+cols.forEach((c,i)=>{const cell=cells[i];fields[c]=cellText(cell);const u=cellUrl(cell);if(u)urls[c]=u;if(!u){const fromText=findUrl(fields[c]);if(fromText)urls[c]=fromText}});
+return {fields,urls};
+});
+if(source.tipo==='afiliacao'){
+const items=[];let section='';
+for(const row of raw){
+const f=row.fields,name=firstFilled(f,['Produtor/Programa','Produtor']),link=String(f['Link de cadastro']||'').trim(),signup=row.urls['Link de cadastro']||findUrl(link);
+const hasOther=['Nicho','Comissão','Regra do Google Ads','Busca no Google','Evento/Data','Aba de origem','Status'].some(k=>String(f[k]||'').trim());
+if(signup||link){
+if(!signup&&link) {/* gviz trouxe só o rótulo, sem URL */}
+items.push({tipo:source.tipo,tab:tab[0],nome:name||link,produtor:name,secao:section,secaoCurta:shortSection(section),signup,status:String(f.Status||'').trim(),fields:f,urls:row.urls});
+}else if(name&&!hasOther&&isSectionTitle(name)){section=name}
+}
+return items;
+}
+return raw.filter(row=>firstFilled(row.fields,NAME_KEYS)).map(row=>{
+const f=row.fields,nome=firstFilled(f,NAME_KEYS);
+return {tipo:source.tipo,tab:tab[0],nome,produtor:f.Produtor||f.Anunciante||f['Produtor/Programa']||'',fields:f,urls:row.urls};
+});
+}
 function readTab(source,tab){return new Promise((resolve,reject)=>{
 const name='sheetCallback'+(++seq),script=document.createElement('script');
 const clean=()=>{clearTimeout(timer);script.remove();delete window[name]};
 const fail=()=>{clean();reject(new Error(tab[0]))};
 const timer=setTimeout(fail,18000);
 window[name]=data=>{clean();if(data.status!=='ok'||!data.table){reject(new Error(tab[0]));return}
-const cols=data.table.cols.map(c=>c.label||'');
-const rows=data.table.rows.map(r=>Object.fromEntries(cols.map((c,i)=>[c,r.c?.[i]?.f??r.c?.[i]?.v??''])));
-resolve(rows.filter(r=>String(r.Produto||r.Evento||r.Produtor||r.Anunciante||'').trim()).map(r=>({tipo:source.tipo,tab:tab[0],nome:r.Produto||r.Evento||r.Produtor||r.Anunciante,produtor:r.Produtor||r.Anunciante||'',fields:r})));
+resolve(parseRows(source,tab,data));
 };
 const p=new URLSearchParams({gid:String(tab[1]),headers:'1',tqx:'out:json;responseHandler:'+name,_:String(Date.now())});
 script.src='https://docs.google.com/spreadsheets/d/'+source.id+'/gviz/tq?'+p;script.onerror=fail;document.head.append(script);
 })}
 function updateTabs(){const old=tabs.value;const names=[...new Set(sources.filter(s=>current==='todos'||s.tipo===current).flatMap(s=>s.tabs.map(t=>t[0])))];tabs.replaceChildren(new Option('Todas as abas',''),...names.map(n=>new Option(n,n)));if(names.includes(old))tabs.value=old;}
-function field(k,v){if(!String(v??'').trim())return '';const val=String(v);let body=esc(val);if(/^https?:\/\/[^\s]+$/i.test(val))body='<a href="'+esc(val)+'" target="_blank" rel="noopener noreferrer">Abrir link ↗</a>';return '<div class="field"><span>'+esc(k)+'</span><div>'+body+'</div></div>'}
-function render(){const q=norm(search.value.trim());const items=garimpos.filter(x=>(current==='todos'||x.tipo===current)&&(!tabs.value||x.tab===tabs.value)&&norm([x.tab,...Object.values(x.fields)].join(' ')).includes(q));count.textContent=items.length+' oportunidade(s)';list.innerHTML=items.length?items.map(x=>'<article class="item"><div><span class="tag '+(x.tipo==='gringa'?'gold':'')+'">'+(x.tipo==='gringa'?'Lançamento na Gringa':'Low Ticket')+'</span><h3>'+esc(x.nome)+'</h3><p>'+esc(x.produtor)+' · '+esc(x.tab)+'</p>'+Object.entries(x.fields).filter(([k])=>!['Produto','Evento','Produtor','Anunciante'].includes(k)).map(([k,v])=>field(k,v)).join('')+'</div></article>').join(''):'<div class="empty">'+(loading?'Carregando planilhas…':errors.length?'Não foi possível carregar todos os dados. Tente atualizar.':'Nenhum garimpo encontrado.')+'</div>';}
+function field(k,v,url){if(!String(v??'').trim()&&!url)return '';const val=String(v||url||'');const href=url||findUrl(val);let body=esc(val);if(href)body='<a href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+(findUrl(val)===href?'Abrir link ↗':esc(val)+' ↗')+'</a>';return '<div class="field"><span>'+esc(k)+'</span><div>'+body+'</div></div>'}
+function tagFor(x){if(x.tipo==='gringa')return {cls:'gold',label:'Lançamento na Gringa'};if(x.tipo==='afiliacao')return {cls:'green',label:x.secaoCurta||'Afiliação aberta'};return {cls:'',label:'Low Ticket'}}
+function card(x){
+const t=tagFor(x);
+const status=x.tipo==='afiliacao'&&x.status?'<span class="status">'+esc(x.status)+'</span>':'';
+const cta=x.signup?'<a class="cta" href="'+esc(x.signup)+'" target="_blank" rel="noopener noreferrer">Cadastrar ↗</a>':'';
+const sub=x.tipo==='afiliacao'?('Afiliação aberta · '+esc(x.fields.Nicho||x.produtor)+' · '+esc(x.tab)):esc(x.produtor)+' · '+esc(x.tab);
+const skip=new Set(SKIP_FIELDS);if(x.tipo==='afiliacao')skip.add('Status');
+const fieldsHtml=Object.entries(x.fields).filter(([k])=>!skip.has(k)).map(([k,v])=>field(k,v,x.urls&&x.urls[k])).join('');
+return '<article class="item"><div><div class="tags"><span class="tag '+t.cls+'">'+esc(t.label)+'</span>'+status+'</div><h3>'+esc(x.nome)+'</h3><p>'+sub+'</p>'+fieldsHtml+cta+'</div></article>';
+}
+function render(){const q=norm(search.value.trim());const items=garimpos.filter(x=>(current==='todos'||x.tipo===current)&&(!tabs.value||x.tab===tabs.value)&&norm([x.tab,x.secao,x.secaoCurta,x.status,...Object.values(x.fields||{})].join(' ')).includes(q));count.textContent=items.length+' oportunidade(s)';
+if(!items.length){list.innerHTML='<div class="empty">'+(loading?'Carregando planilhas…':errors.length?'Não foi possível carregar todos os dados. Tente atualizar.':'Nenhum garimpo encontrado.')+'</div>';return}
+if(current==='afiliacao'){const sorted=[...items].sort((a,b)=>sectionRank(a.secao)-sectionRank(b.secao)||String(a.nome).localeCompare(String(b.nome),'pt-BR'));let html='',last='';for(const x of sorted){const label=x.secao||x.secaoCurta||'Outros';if(label!==last){html+='<div class="group">'+esc(label)+'</div>';last=label}html+=card(x)}list.innerHTML=html;return}
+list.innerHTML=items.map(card).join('');}
 function filter(v){current=v;buttons.forEach(b=>{const active=b.dataset.filter===v;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});updateTabs();render();}
+function filterFromHash(hash){const h=(hash||'').replace('#','');if(h==='lowticket'||h==='gringa'||h==='afiliacao')return h;return 'todos'}
 async function sync(){if(loading)return;loading=true;status.textContent='Consultando Google Planilhas…';render();const jobs=sources.flatMap(s=>s.tabs.map(t=>({s,t})));const results=await Promise.allSettled(jobs.map(j=>readTab(j.s,j.t)));errors=[];const next=[];results.forEach((r,i)=>{if(r.status==='fulfilled')next.push(...r.value);else{errors.push(jobs[i].t[0]);next.push(...garimpos.filter(x=>x.tipo===jobs[i].s.tipo&&x.tab===jobs[i].t[0]));}});garimpos=next;loading=false;status.textContent=errors.length?'Falha ao atualizar: '+errors.join(', '):'Atualizado às '+new Date().toLocaleTimeString('pt-BR');render();}
 buttons.forEach(b=>b.addEventListener('click',()=>filter(b.dataset.filter)));
 document.querySelectorAll('[data-target]').forEach(a=>a.addEventListener('click',()=>filter(a.dataset.target)));
-document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>filter(a.hash==='#lowticket'?'lowticket':a.hash==='#gringa'?'gringa':'todos')));
-search.addEventListener('input',render);tabs.addEventListener('change',render);document.querySelector('#refresh').addEventListener('click',sync);updateTabs();sync();setInterval(sync,120000);
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>filter(filterFromHash(a.hash))));
+search.addEventListener('input',render);tabs.addEventListener('change',render);document.querySelector('#refresh').addEventListener('click',sync);updateTabs();filter(filterFromHash(location.hash));sync();setInterval(sync,120000);
 </script></body></html>
