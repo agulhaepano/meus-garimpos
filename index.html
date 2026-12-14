@@ -22,7 +22,7 @@ header{border-bottom:1px solid #392b49;background:#0f0b17d9;position:sticky;top:
 .trend{display:inline-flex;font-size:12px;padding:6px 11px;border-radius:40px;border:1px solid}.trend.up{background:#143d2a;border-color:#2f9d63;color:#b7f5d0}.trend.down{background:#4a1520;border-color:#c0475f;color:#ffd0d9}.trend.flat{background:#2a2238;border-color:#5a4a6e;color:#e8dcf4}.trend.new{background:#55380f;border-color:#b98527;color:#ffe5af}
 .links2{display:flex;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:12px}.links2 a{color:var(--purple);font-weight:600;font-size:14px}.motivo{font-size:13px;color:#dccfe9;line-height:1.5;margin:8px 0}.updated{color:var(--gold);font-size:13px}
 .hist-table{width:100%;border-collapse:collapse;margin-bottom:65px}.hist-table th,.hist-table td{border-bottom:1px solid #30243c;padding:12px 10px;text-align:left;font-size:14px;vertical-align:middle}.hist-table th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px}.hist-table td small{color:var(--muted)}.days{font-size:12px;color:#ae9abc;font-family:ui-monospace,monospace}
-@media(max-width:730px){.hist-table th:nth-child(4),.hist-table td:nth-child(4){display:none}.kpis{grid-template-columns:repeat(3,1fr)}}
+.chartbox{margin:10px 0 6px;background:#ffffff08;border:1px solid #3a2a48;border-radius:12px;padding:8px 6px 4px}.chartbox .chart-title{font-size:11px;color:var(--muted);padding:0 6px 2px;text-transform:uppercase;letter-spacing:.4px}.chartbox svg{display:block;width:100%;height:auto}.chart-note{font-size:11px;color:var(--gold);padding:0 6px 4px}.chart-today{font-size:13px;color:#ffe5af;font-weight:700;padding:0 6px 4px}.hist-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;padding-bottom:65px}.hist-card .hc-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;flex-wrap:wrap}.hist-card h3{margin:6px 0 2px;font-size:18px}.hist-card small{color:var(--muted)}@media(max-width:730px){.hist-cards{grid-template-columns:1fr}}.kpis{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
@@ -34,9 +34,9 @@ header{border-bottom:1px solid #392b49;background:#0f0b17d9;position:sticky;top:
 <div class="lt-bar"><span style="color:var(--muted);font-size:13px">Vistos pela 1ª vez:</span><button class="chip d" data-days="0">Hoje</button><button class="chip d" data-days="3">Últimos 3 dias</button><button class="chip d" data-days="7">7 dias</button><button class="chip d" data-days="30">30 dias</button><button class="chip d active" data-days="all">Todos</button><label>ou no dia <input type="date" id="lt-date"></label><label>Ordenar <select id="lt-sort"><option value="novos">Mais recentes</option><option value="ads">Mais anúncios</option><option value="cresc">Crescendo mais rápido</option><option value="criativos">Mais criativos</option><option value="preco">Menor preço</option></select></label></div>
 <div class="lt-bar" id="lt-markets"></div><div class="lt-bar" id="lt-niches"></div>
 <div id="lt-list" class="grid" aria-live="polite"><div class="empty">Carregando ofertas…</div></div></section>
-<section id="historico"><div class="section-head"><h2>📈 Histórico de criativos</h2><small>Criativos distintos ativos por dia, por oferta</small></div>
+<section id="historico"><div class="section-head"><h2>📈 Histórico de criativos</h2><small>Anúncios ativos por dia, por oferta (últimos 25 dias)</small></div>
 <p style="color:var(--muted);margin-top:-10px">Escalando ↑ = criativos subiram mais de 10% nos últimos dias · Caindo ↓ = caíram mais de 10% · Estável = variação pequena.</p>
-<div style="overflow-x:auto"><table class="hist-table"><thead><tr><th>Oferta</th><th>Tendência</th><th>Criativos/dia</th><th>Últimos dias (criativos · anúncios)</th><th>Hoje</th></tr></thead><tbody id="hist-body"><tr><td colspan="5" class="empty">Carregando histórico…</td></tr></tbody></table></div></section></main><footer>Meus Garimpos • Central de oportunidades</footer>
+<div id="hist-body" class="hist-cards" aria-live="polite"><div class="empty">Carregando histórico…</div></div></section></main><footer>Meus Garimpos • Central de oportunidades</footer>
 <script>
 const sources=[
 {tipo:'afiliacao',id:'1BAv8Frh7LrMzsR1xRcsVS5ygRSRS0Zb0eNGZ9ssp1VE',tabs:[['Afiliação aberta',1883204323]]},
@@ -58,15 +58,17 @@ function sectionRank(s){const label=shortSection(s);return ['Liberado','Liberado
 function firstFilled(fields,keys){for(const k of keys){const v=String(fields[k]||'').trim();if(v)return v}return ''}
 function parseRows(source,tab,data){
 const cols=data.table.cols.map(c=>c.label||'');
-const raw=(data.table.rows||[]).map(r=>{
+const xl=((window.MG&&window.MG.links)||{})[String(tab[1])];
+const raw=(data.table.rows||[]).map((r,ri)=>{
 const cells=r.c||[],fields={},urls={};
-cols.forEach((c,i)=>{const cell=cells[i];fields[c]=cellText(cell);const u=cellUrl(cell);if(u)urls[c]=u;if(!u){const fromText=findUrl(fields[c]);if(fromText)urls[c]=fromText}});
+cols.forEach((c,i)=>{const cell=cells[i];fields[c]=cellText(cell);const u=cellUrl(cell);if(u)urls[c]=u;if(!u){const fromText=findUrl(fields[c]);if(fromText)urls[c]=fromText}
+if(!urls[c]&&xl&&xl.linhas&&xl.linhas[String(ri)]&&xl.linhas[String(ri)][c])urls[c]=xl.linhas[String(ri)][c]});
 return {fields,urls};
 });
 if(source.tipo==='afiliacao'){
 const items=[];let section='';
 for(const row of raw){
-const f=row.fields,name=firstFilled(f,['Produtor/Programa','Produtor']),link=String(f['Link de cadastro']||'').trim(),signup=row.urls['Link de cadastro']||findUrl(link);
+const f=row.fields,name=firstFilled(f,['Produtor/Programa','Produtor']),link=String(f['Link de cadastro']||'').trim(),signup=row.urls['Link de cadastro']||findUrl(link)||looseUrl(link);
 const hasOther=['Nicho','Comissão','Regra do Google Ads','Busca no Google','Evento/Data','Aba de origem','Status'].some(k=>String(f[k]||'').trim());
 if(signup||link){
 if(!signup&&link) {/* gviz trouxe só o rótulo, sem URL */}
@@ -92,7 +94,15 @@ const p=new URLSearchParams({gid:String(tab[1]),headers:'1',tqx:'out:json;respon
 script.src='https://docs.google.com/spreadsheets/d/'+source.id+'/gviz/tq?'+p;script.onerror=fail;document.head.append(script);
 })}
 function updateTabs(){const old=tabs.value;const names=[...new Set(sources.filter(s=>current==='todos'||s.tipo===current).flatMap(s=>s.tabs.map(t=>t[0])))];tabs.replaceChildren(new Option('Todas as abas',''),...names.map(n=>new Option(n,n)));if(names.includes(old))tabs.value=old;}
-function field(k,v,url){if(!String(v??'').trim()&&!url)return '';const val=String(v||url||'');const href=url||findUrl(val);let body=esc(val);if(href)body='<a href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+(findUrl(val)===href?'Abrir link ↗':esc(val)+' ↗')+'</a>';return '<div class="field"><span>'+esc(k)+'</span><div>'+body+'</div></div>'}
+function looseUrl(val){const s=String(val??'').trim();if(/^https?:\/\/[^\s<>"']+$/i.test(s))return s;if(/^(www\.)?[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}(\/[^\s]*)?$/i.test(s)&&!/\s/.test(s))return 'https://'+s;return ''}
+function libSearch(domain){return domain?'https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q='+encodeURIComponent(domain):''}
+function salesDomain(x){const u=Object.entries(x.urls||{}).find(([k])=>/p[aá]gina de vendas|p[aá]gina de captura|site/i.test(k));let s=u?u[1]:'';if(!s){const f=Object.entries(x.fields||{}).find(([k])=>/p[aá]gina de vendas|p[aá]gina de captura|^site$/i.test(k));s=f?looseUrl(f[1]):''}try{return s?new URL(s).hostname.replace(/^www\./,''):''}catch(e){return ''}}
+function field(k,v,url,x){if(!String(v??'').trim()&&!url)return '';const val=String(v||url||'');let href=url||findUrl(val)||looseUrl(val);
+const isLib=/biblioteca/i.test(k);
+if(!href&&isLib&&x){href=libSearch(salesDomain(x))}
+let body=esc(val);
+if(href){const label=isLib?'Abrir biblioteca ↗':(findUrl(val)===href||looseUrl(val)===href?'Abrir link ↗':esc(val)+' ↗');body='<a href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+label+'</a>'}
+return '<div class="field"><span>'+esc(k)+'</span><div>'+body+'</div></div>'}
 function tagFor(x){if(x.tipo==='gringa')return {cls:'gold',label:'Lançamento na Gringa'};if(x.tipo==='afiliacao')return {cls:'green',label:x.secaoCurta||'Afiliação aberta'};return {cls:'',label:'Low Ticket'}}
 function card(x){
 const t=tagFor(x);
@@ -100,7 +110,7 @@ const status=x.tipo==='afiliacao'&&x.status?'<span class="status">'+esc(x.status
 const cta=x.signup?'<a class="cta" href="'+esc(x.signup)+'" target="_blank" rel="noopener noreferrer">Cadastrar ↗</a>':'';
 const sub=x.tipo==='afiliacao'?('Afiliação aberta · '+esc(x.fields.Nicho||x.produtor)+' · '+esc(x.tab)):esc(x.produtor)+' · '+esc(x.tab);
 const skip=new Set(SKIP_FIELDS);if(x.tipo==='afiliacao')skip.add('Status');
-const fieldsHtml=Object.entries(x.fields).filter(([k])=>!skip.has(k)).map(([k,v])=>field(k,v,x.urls&&x.urls[k])).join('');
+const fieldsHtml=Object.entries(x.fields).filter(([k])=>!skip.has(k)).map(([k,v])=>field(k,v,x.urls&&x.urls[k],x)).join('')+sheetChart(x);
 return '<article class="item"><div><div class="tags"><span class="tag '+t.cls+'">'+esc(t.label)+'</span>'+status+'</div><h3>'+esc(x.nome)+'</h3><p>'+sub+'</p>'+fieldsHtml+cta+'</div></article>';
 }
 function render(){const q=norm(search.value.trim());const items=garimpos.filter(x=>(current==='todos'||x.tipo===current)&&(!tabs.value||x.tab===tabs.value)&&norm([x.tab,x.secao,x.secaoCurta,x.status,...Object.values(x.fields||{})].join(' ')).includes(q));count.textContent=items.length+' oportunidade(s)';
@@ -109,7 +119,34 @@ if(current==='afiliacao'){const sorted=[...items].sort((a,b)=>sectionRank(a.seca
 list.innerHTML=items.map(card).join('');}
 function filter(v){current=v;buttons.forEach(b=>{const active=b.dataset.filter===v;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});updateTabs();render();}
 function filterFromHash(hash){const h=(hash||'').replace('#','');if(h==='lowticket'||h==='gringa'||h==='afiliacao')return h;return 'todos'}
-async function sync(){if(loading)return;loading=true;status.textContent='Consultando Google Planilhas…';render();const jobs=sources.flatMap(s=>s.tabs.map(t=>({s,t})));const results=await Promise.allSettled(jobs.map(j=>readTab(j.s,j.t)));errors=[];const next=[];results.forEach((r,i)=>{if(r.status==='fulfilled')next.push(...r.value);else{errors.push(jobs[i].t[0]);next.push(...garimpos.filter(x=>x.tipo===jobs[i].s.tipo&&x.tab===jobs[i].t[0]));}});garimpos=next;loading=false;status.textContent=errors.length?'Falha ao atualizar: '+errors.join(', '):'Atualizado às '+new Date().toLocaleTimeString('pt-BR');render();}
+async function sync(){if(loading)return;if(window.MG&&window.MG.linksPromise){await window.MG.linksPromise}loading=true;status.textContent='Consultando Google Planilhas…';render();const jobs=sources.flatMap(s=>s.tabs.map(t=>({s,t})));const results=await Promise.allSettled(jobs.map(j=>readTab(j.s,j.t)));errors=[];const next=[];results.forEach((r,i)=>{if(r.status==='fulfilled')next.push(...r.value);else{errors.push(jobs[i].t[0]);next.push(...garimpos.filter(x=>x.tipo===jobs[i].s.tipo&&x.tab===jobs[i].t[0]));}});garimpos=next;loading=false;status.textContent=errors.length?'Falha ao atualizar: '+errors.join(', '):'Atualizado às '+new Date().toLocaleTimeString('pt-BR');render();}
+
+window.MG=window.MG||{};
+function mgChart(id,extra){const M=window.MG,H=(M.hist||{})[id]||[];const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+const N=25,end=Date.parse(today+'T12:00:00Z'),daysArr=[];for(let i=N-1;i>=0;i--)daysArr.push(new Date(end-i*864e5).toISOString().slice(0,10));
+const by={};H.forEach(p=>{if(p&&p.data&&p.anuncios_ativos!=null)by[p.data]=Number(p.anuncios_ativos)});
+const vals=daysArr.map(d=>d in by?by[d]:null);const known=H.filter(p=>p&&p.anuncios_ativos!=null).sort((a,b)=>a.data.localeCompare(b.data));
+const W=360,Hh=190,L=44,R=12,T=14,B=46,pw=W-L-R,ph=Hh-T-B;
+const mx=Math.max(1,...vals.filter(v=>v!=null));const raw=mx/4,pw10=Math.pow(10,Math.floor(Math.log10(raw)));const step=[1,2,2.5,5,10].map(s=>s*pw10).find(s=>s>=raw)||raw;const top=Math.ceil(mx/step)*step||1;
+const X=i=>L+(N===1?pw/2:i*pw/(N-1)),Y=v=>T+ph-(v/top)*ph;
+let s='<svg viewBox="0 0 '+W+' '+Hh+'" role="img" aria-label="Anúncios ativos por dia nos últimos 25 dias">';
+for(let v=0;v<=top+1e-9;v+=step){const y=Y(v).toFixed(1);s+='<line x1="'+L+'" y1="'+y+'" x2="'+(W-R)+'" y2="'+y+'" stroke="#3a2a48" stroke-width="1"/><text x="'+(L-6)+'" y="'+(Number(y)+4)+'" fill="#b9aac9" font-size="11" text-anchor="end">'+Math.round(v).toLocaleString('pt-BR')+'</text>'}
+s+='<line x1="'+L+'" y1="'+T+'" x2="'+L+'" y2="'+(T+ph)+'" stroke="#6b5580" stroke-width="1.2"/><line x1="'+L+'" y1="'+(T+ph)+'" x2="'+(W-R)+'" y2="'+(T+ph)+'" stroke="#6b5580" stroke-width="1.2"/>';
+daysArr.forEach((d,i)=>{if(i%4===0||i===N-1){const x=X(i).toFixed(1);s+='<line x1="'+x+'" y1="'+(T+ph)+'" x2="'+x+'" y2="'+(T+ph+4)+'" stroke="#6b5580"/><text transform="translate('+x+','+(T+ph+10)+') rotate(-45)" fill="#b9aac9" font-size="10" text-anchor="end">'+d.slice(8,10)+'/'+d.slice(5,7)+'</text>'}});
+s+='<text transform="translate(11,'+(T+ph/2)+') rotate(-90)" fill="#ffbf57" font-size="10" text-anchor="middle">anúncios ativos</text><text x="'+(L+pw/2)+'" y="'+(Hh-2)+'" fill="#ffbf57" font-size="10" text-anchor="middle">dias</text>';
+let seg=[];const flush=()=>{if(seg.length>1)s+='<polyline fill="none" stroke="#bd70ff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="'+seg.join(' ')+'"/>';seg=[]};
+vals.forEach((v,i)=>{if(v==null){flush();return}seg.push(X(i).toFixed(1)+','+Y(v).toFixed(1))});flush();
+vals.forEach((v,i)=>{if(v!=null)s+='<circle cx="'+X(i).toFixed(1)+'" cy="'+Y(v).toFixed(1)+'" r="4" fill="#ffbf57" stroke="#1b1229" stroke-width="1.5"><title>'+d_fmt(daysArr[i])+': '+v+' anúncios</title></circle>'});
+s+='</svg>';
+const last=known[known.length-1];
+const note=known.length<=2&&known.length>0?'<div class="chart-note">histórico começa em '+d_fmt(known[0].data)+'</div>':(!known.length?'<div class="chart-note">sem histórico ainda</div>':'');
+return '<div class="chartbox"><div class="chart-title">Anúncios ativos · últimos 25 dias</div>'+(last?'<div class="chart-today">'+Number(last.anuncios_ativos).toLocaleString('pt-BR')+' anúncios ativos'+(last.data===today?' hoje':' em '+d_fmt(last.data))+(last.criativos_distintos!=null?' · '+last.criativos_distintos+' criativos':'')+'</div>':'')+s+note+(extra||'')+'</div>'}
+function d_fmt(s){return s?s.slice(8,10)+'/'+s.slice(5,7):'—'}
+function mgFindOffer(x){const M=window.MG;if(!M.ofertas)return null;const lib=Object.entries(x.urls||{}).find(([k])=>/biblioteca/i.test(k));const m=lib&&String(lib[1]).match(/view_all_page_id=(\d+)/);
+if(m){const o=M.ofertas.find(o=>o.id==='fb-'+m[1]);if(o)return o}
+const dom=salesDomain(x);if(!dom)return null;return M.ofertas.find(o=>o.dominio&&(o.dominio===dom||o.dominio.endsWith('.'+dom)||dom.endsWith('.'+o.dominio)))||null}
+function sheetChart(x){const o=mgFindOffer(x);return o&&(window.MG.hist||{})[o.id]?mgChart(o.id):''}
+window.MG.linksPromise=fetch('data/planilha_links.json?_='+Date.now()).then(r=>r.ok?r.json():null).then(j=>{window.MG.links=(j&&j.abas)||{}}).catch(()=>{window.MG.links={}});
 buttons.forEach(b=>b.addEventListener('click',()=>filter(b.dataset.filter)));
 document.querySelectorAll('[data-target]').forEach(a=>a.addEventListener('click',()=>filter(a.dataset.target)));
 document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>filter(filterFromHash(a.hash))));
@@ -121,6 +158,7 @@ const ymd=d=>new Intl.DateTimeFormat('en-CA',{timeZone:TZ,year:'numeric',month:'
 const fmtD=s=>s?s.split('-').reverse().join('/'):'—';
 const sym={BRL:'R$ ',EUR:'€ ',USD:'US$ ',MXN:'MX$ ',CZK:'Kč ','$':'$ '};
 const money=(v,c)=>v==null?'—':(sym[c]||(c?c+' ':''))+Number(v).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+function libHref(o){return o.url_biblioteca||(o.dominio?libSearch(o.dominio):'#')}
 let OF=[],H={},days='all',dateSel='',market='',niche='';
 const daysBetween=(a,b)=>Math.round((Date.parse(a)-Date.parse(b))/864e5);
 function trend(id){const h=(H[id]||[]).filter(x=>x.criativos_distintos!=null);if(h.length<2)return {k:'new',label:'Novo — aguardando histórico',pct:null};
@@ -134,13 +172,13 @@ function ltCard(o){const t=trend(o.id);
 const tags=(o.tags||[]).map(x=>'<span class="tag '+(x==='Sazonal'?'gold':x==='Order bump'?'green':'')+'">'+(x==='Sazonal'?'🎄 ':'')+esc(x)+'</span>').join('');
 return '<article class="item"><div class="tags"><span class="tag">'+esc(o.nicho||'Low ticket')+'</span>'+tags+'<span class="trend '+t.k+'">'+esc(t.label)+'</span></div>'+
 '<p class="updated" style="margin:14px 0 0">📅 Encontrado em '+fmtD(o.primeira_vez_visto)+'</p><h3 style="margin-top:6px">'+esc(o.nome)+'</h3><p>'+esc([o.idioma&&o.idioma.toUpperCase(),o.pais_origem,o.dominio].filter(Boolean).join(' · '))+'</p>'+
-'<div class="kpis"><div class="kpi"><b>'+esc(money(o.preco,o.moeda))+'</b><span>preço front</span></div><div class="kpi"><b>'+esc(o.anuncios_ativos??'—')+'</b><span>anúncios ativos</span></div><div class="kpi"><b>'+esc(o.criativos_distintos??'—')+'</b><span>criativos</span></div></div>'+
+'<div class="kpis"><div class="kpi"><b>'+esc(money(o.preco,o.moeda))+'</b><span>preço front</span></div><div class="kpi"><b>'+esc(o.criativos_distintos??'—')+'</b><span>criativos</span></div><div class="kpi"><b>'+esc(o.seguidores?Number(o.seguidores).toLocaleString('pt-BR'):'—')+'</b><span>seguidores</span></div></div>'+mgChart(o.id)+
 '<div class="field"><span>Rodando desde · visto pela 1ª vez</span>'+fmtD(o.inicio_mais_antigo)+' · '+fmtD(o.primeira_vez_visto)+'</div>'+
 '<div class="field"><span>Mercados sugeridos</span>'+esc((o.mercados_sugeridos||[]).join(' · '))+'</div>'+
 (o.checkout||o.order_bumps!=null?'<div class="field"><span>Checkout · order bumps</span>'+esc(o.checkout||'—')+(o.order_bumps!=null?' · '+esc(o.order_bumps):'')+'</div>':'')+
-(o.seguidores?'<div class="field"><span>Seguidores da página</span>'+esc(Number(o.seguidores).toLocaleString('pt-BR'))+'</div>':'')+
+
 '<p class="motivo">'+esc(o.motivo||'')+'</p>'+
-'<div class="links2">'+(o.url_pagina?'<a href="'+esc(o.url_pagina)+'" target="_blank" rel="noopener noreferrer">Página de vendas ↗</a>':'')+'<a href="'+esc(o.url_biblioteca)+'" target="_blank" rel="noopener noreferrer">Biblioteca de anúncios ↗</a></div></article>'}
+'<div class="links2">'+(o.url_pagina?'<a href="'+esc(o.url_pagina)+'" target="_blank" rel="noopener noreferrer">Página de vendas ↗</a>':'')+'<a href="'+esc(libHref(o))+'" target="_blank" rel="noopener noreferrer">Abrir biblioteca ↗</a></div></article>'}
 function chips(el,vals,cur,set,label){el.innerHTML='<span style="color:var(--muted);font-size:13px">'+label+'</span><button class="chip'+(cur?'':' active')+'" data-v="">Todos</button>'+vals.map(v=>'<button class="chip'+(v===cur?' active':'')+'" data-v="'+esc(v)+'">'+esc(v)+'</button>').join('');el.querySelectorAll('button').forEach(b=>b.onclick=()=>{set(b.dataset.v);renderLT()})}
 function renderLT(){const today=ymd(new Date());const q=norm(document.querySelector('#search').value.trim());
 let items=OF.filter(o=>{const f=o.primeira_vez_visto||'';if(dateSel){if(f!==dateSel)return false}else if(days!=='all'){if(daysBetween(today,f)>Number(days))return false}
@@ -152,11 +190,13 @@ document.querySelector('#lt-count').textContent=items.length+' oferta(s)';
 document.querySelector('#lt-list').innerHTML=items.length?items.map(ltCard).join(''):'<div class="empty">Nenhuma oferta nesse filtro.</div>';
 chips(document.querySelector('#lt-markets'),[...new Set(OF.flatMap(o=>o.mercados_sugeridos||[]))].sort(),market,v=>market=v,'Mercado:');
 chips(document.querySelector('#lt-niches'),[...new Set(OF.map(o=>o.nicho).filter(Boolean))].sort(),niche,v=>niche=v,'Nicho:');}
-function renderHist(){const rows=[...OF].sort((a,b)=>{const ta=trend(a.id),tb=trend(b.id);return (tb.pct??-1e9)-(ta.pct??-1e9)||(b.criativos_distintos||0)-(a.criativos_distintos||0)});
-document.querySelector('#hist-body').innerHTML=rows.map(o=>{const t=trend(o.id),h=H[o.id]||[],l=h[h.length-1]||{};
-const lastDays=h.slice(-7).map(x=>fmtD(x.data).slice(0,5)+': '+(x.criativos_distintos??'—')+' · '+(x.anuncios_ativos??'—')).join('<br>');
-return '<tr><td><b>'+esc(o.nome)+'</b><br><small>'+esc(o.nicho||'')+'</small></td><td><span class="trend '+t.k+'">'+esc(t.label)+(t.pct!=null&&t.k!=='flat'?' '+(t.pct>0?'+':'')+t.pct.toFixed(0)+'%':'')+'</span></td><td>'+spark(o.id)+'</td><td class="days">'+(lastDays||'—')+'</td><td><b>'+esc(l.criativos_distintos??'—')+'</b> <small>criativos</small><br><b>'+esc(l.anuncios_ativos??'—')+'</b> <small>anúncios</small></td></tr>'}).join('')||'<tr><td colspan="5" class="empty">Sem histórico ainda.</td></tr>'}
-async function loadLT(){try{const [a,b]=await Promise.all([fetch('data/ofertas.json?_='+Date.now()).then(r=>r.json()),fetch('data/historico.json?_='+Date.now()).then(r=>r.json())]);OF=a.ofertas||[];H=b.historico||{};
+function renderHist(){const rows=[...OF].sort((a,b)=>{const ta=trend(a.id),tb=trend(b.id);return (tb.pct??-1e9)-(ta.pct??-1e9)||(b.anuncios_ativos||0)-(a.anuncios_ativos||0)});
+document.querySelector('#hist-body').innerHTML=rows.map(o=>{const t=trend(o.id),hh=H[o.id]||[];
+const lastDays=hh.slice(-25).map(x=>fmtD(x.data).slice(0,5)+': '+(x.anuncios_ativos??'—')+' anúncios · '+(x.criativos_distintos??'—')+' criativos').join('<br>');
+return '<article class="item hist-card"><div class="hc-head"><div><h3>'+esc(o.nome)+'</h3><small>'+esc(o.nicho||'')+' · 📅 Encontrado em '+fmtD(o.primeira_vez_visto)+'</small></div><span class="trend '+t.k+'">'+esc(t.label)+(t.pct!=null&&t.k!=='flat'?' '+(t.pct>0?'+':'')+t.pct.toFixed(0)+'%':'')+'</span></div>'+mgChart(o.id)+
+'<details><summary style="cursor:pointer;color:var(--muted);font-size:13px">Ver números por dia</summary><div class="days" style="margin-top:6px">'+(lastDays||'—')+'</div></details>'+
+'<div class="links2">'+(o.url_pagina?'<a href="'+esc(o.url_pagina)+'" target="_blank" rel="noopener noreferrer">Página de vendas ↗</a>':'')+'<a href="'+esc(libHref(o))+'" target="_blank" rel="noopener noreferrer">Abrir biblioteca ↗</a></div></article>'}).join('')||'<div class="empty">Sem histórico ainda.</div>'}
+async function loadLT(){try{const [a,b]=await Promise.all([fetch('data/ofertas.json?_='+Date.now()).then(r=>r.json()),fetch('data/historico.json?_='+Date.now()).then(r=>r.json())]);OF=a.ofertas||[];H=b.historico||{};window.MG.ofertas=OF;window.MG.hist=H;if(typeof render==='function'&&garimpos.length)render();
 const d=new Date(a.atualizado_em);document.querySelector('#lt-updated').textContent='Última atualização: '+(isNaN(d)?a.atualizado_em:d.toLocaleString('pt-BR',{timeZone:TZ,dateStyle:'short',timeStyle:'short'}))+' (horário de Brasília)';renderLT();renderHist()}catch(e){document.querySelector('#lt-list').innerHTML='<div class="empty">Não foi possível carregar as ofertas.</div>'}}
 document.querySelectorAll('.chip.d').forEach(b=>b.onclick=()=>{days=b.dataset.days;dateSel='';document.querySelector('#lt-date').value='';document.querySelectorAll('.chip.d').forEach(x=>x.classList.toggle('active',x===b));renderLT()});
 document.querySelector('#lt-date').onchange=e=>{dateSel=e.target.value;document.querySelectorAll('.chip.d').forEach(x=>x.classList.toggle('active',!dateSel&&x.dataset.days==='all'));if(dateSel)document.querySelectorAll('.chip.d').forEach(x=>x.classList.remove('active'));renderLT()};

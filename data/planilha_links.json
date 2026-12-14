@@ -1,0 +1,633 @@
+{
+ "atualizado_em": "2026-12-14T01:34:00-0300",
+ "abas": {
+  "1883204323": {
+   "aba": "Afiliação aberta",
+   "alinhado": true,
+   "linhas": {
+    "3": {
+     "Link de cadastro": "https://affiliates.clubreadydjschool.com/signup/"
+    },
+    "4": {
+     "Link de cadastro": "https://www.primalhealthcoach.com/referral-partner-sign-up/"
+    },
+    "5": {
+     "Link de cadastro": "https://affiliates.foodrevolution.org/register/"
+    },
+    "6": {
+     "Link de cadastro": "https://marisapeer.com/affiliates/"
+    },
+    "7": {
+     "Link de cadastro": "https://learning.positiveparentingsolutions.com/affiliates"
+    },
+    "8": {
+     "Link de cadastro": "https://affiliates.digitalcloud.training/register"
+    },
+    "9": {
+     "Link de cadastro": "https://spiritdogtraining.com/affiliate-signup/"
+    },
+    "11": {
+     "Link de cadastro": "https://shop.thomasjfrank.com/affiliates"
+    },
+    "12": {
+     "Link de cadastro": "https://partners.dub.co/lifestyle-business-academy"
+    },
+    "13": {
+     "Link de cadastro": "https://momsoncall.com/pages/affiliates"
+    }
+   }
+  },
+  "1025634759": {
+   "aba": "04122026",
+   "alinhado": true,
+   "linhas": {
+    "0": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=133460211638",
+     "Link de afiliação": "https://marisapeer.com/affiliates/",
+     "Site": "https://marisapeer.com",
+     "Programa de afiliados": "https://marisa.everflowclient.io/affiliate/signup"
+    },
+    "1": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=64040863005",
+     "Link de afiliação": "https://learning.positiveparentingsolutions.com/affiliates",
+     "Site": "https://www.positiveparentingsolutions.com",
+     "Programa de afiliados": "https://www.positiveparentingsolutions.com/affiliates-tos/"
+    },
+    "2": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=2136581736607586",
+     "Link de afiliação": "https://affiliates.digitalcloud.training/register",
+     "Site": "https://digitalcloud.training",
+     "Programa de afiliados": "https://digitalcloud.training/affiliates/"
+    },
+    "3": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=196997877512017",
+     "Link de afiliação": "https://spiritdogtraining.com/affiliate-signup/",
+     "Site": "https://spiritdogtraining.com",
+     "Programa de afiliados": "https://spiritdogtraining.com/affiliate-signup/"
+    },
+    "4": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=141352332569363",
+     "Link de afiliação": "https://momsoncall.com/pages/affiliates",
+     "Site": "https://momsoncall.com",
+     "Programa de afiliados": "https://momsoncall.com/pages/affiliates"
+    }
+   }
+  },
+  "1205688649": {
+   "aba": "03122026",
+   "alinhado": true,
+   "linhas": {
+    "0": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1380349355571203",
+     "Link de afiliação": "https://affiliates.clubreadydjschool.com/signup/",
+     "Site": "https://www.clubreadydjschool.com",
+     "Programa de afiliados": "https://affiliates.clubreadydjschool.com/terms/"
+    },
+    "1": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=448840265304460",
+     "Link de afiliação": "https://www.primalhealthcoach.com/referral-partner-sign-up/",
+     "Site": "https://www.primalhealthcoach.com",
+     "Programa de afiliados": "https://www.primalhealthcoach.com/primal-health-coach-referral-partner-terms-and-conditions/"
+    },
+    "2": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=282915761783958",
+     "Link de afiliação": "https://affiliates.foodrevolution.org/register/",
+     "Site": "https://foodrevolution.org",
+     "Programa de afiliados": "https://affiliates.foodrevolution.org/terms-and-conditions/"
+    },
+    "3": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=116053975121482",
+     "Link de afiliação": "https://shop.thomasjfrank.com/affiliates",
+     "Site": "https://thomasjfrank.com",
+     "Programa de afiliados": "https://shop.thomasjfrank.com/affiliates"
+    },
+    "4": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=195803507838611",
+     "Página de captura": "https://lifestylebusiness.com/launchpad-challenge/",
+     "Link de afiliação": "https://partners.dub.co/lifestyle-business-academy",
+     "Site": "https://aliabdaal.com/",
+     "Programa de afiliados": "https://dub.co/legal/partners"
+    }
+   }
+  },
+  "1151444395": {
+   "aba": "02122026",
+   "alinhado": true,
+   "linhas": {
+    "0": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=195803507838611",
+     "Página de captura": "https://lifestylebusiness.com/launchpad-challenge/",
+     "Link de afiliação": "https://partners.dub.co/lifestyle-business-academy",
+     "Site": "https://aliabdaal.com/"
+    },
+    "1": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=362592387286",
+     "Página de captura": "https://www.thecompoundeffect.com/3-day-workshop-registration",
+     "Site": "https://darrenhardy.com/"
+    },
+    "2": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=791918000851409",
+     "Página de captura": "https://www.authoritydotio.com/sales-page-640856291788450789807",
+     "Site": "https://sunnylenarduzzi.com/"
+    }
+   }
+  },
+  "259675396": {
+   "aba": "30112026",
+   "alinhado": true,
+   "linhas": {
+    "0": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=182708684718",
+     "Página de captura": "https://product.soundstrue.com/the-spirituality-of-internal-family-systems/",
+     "Link de afiliação": "https://soundstrue.postaffiliatepro.com/affiliates/signup.php#SignupForm",
+     "Site": "https://www.soundstrue.com/"
+    },
+    "1": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=123895198258",
+     "Página de captura": "https://www.discover.hayhouse.com/artofbeingeasilypleased-live/",
+     "Site": "https://www.hayhouse.com/"
+    }
+   }
+  },
+  "1697512459": {
+   "aba": "29112026",
+   "alinhado": true,
+   "linhas": {
+    "0": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?id=1391450066220650",
+     "Página de captura": "https://3daybrandaccelerator.com/",
+     "Link de afiliação": "https://whop.com/activate-your-vsn/",
+     "Site": "https://activateyourvsn.com/"
+    },
+    "1": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?id=1729726965491599",
+     "Página de captura": "https://event.lovingonpurposementorship.com/",
+     "Site": "https://www.lovingonpurpose.com/"
+    }
+   }
+  },
+  "1012939663": {
+   "aba": "28112026",
+   "alinhado": true,
+   "linhas": {
+    "0": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=8835114131",
+     "Página de captura": "https://traders.timothysykes.com/millionaire-trader-playbook/mtp-cart",
+     "Link de afiliação": "https://millionairepub.everflowclient.io/affiliate/signup",
+     "Site": "https://www.timothysykes.com/"
+    },
+    "1": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=111783969059",
+     "Página de captura": "https://live.aiadvantage.com/register-now",
+     "Link de afiliação": "https://support.tonyrobbins.com/hc/en-us/articles/47252732493075-How-to-Apply-to-the-Tony-Robbins-Affiliate-Program",
+     "Site": "https://www.tonyrobbins.com/"
+    },
+    "2": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=17457692073",
+     "Página de captura": "https://live.aiadvantage.com/register-now",
+     "Link de afiliação": "https://affiliate.mastermind.com/partner-home",
+     "Site": "https://mastermind.com/"
+    },
+    "3": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=193012332345",
+     "Página de captura": "https://www.amyporterfield.com/training",
+     "Link de afiliação": "https://www.amyporterfield.com/transcript/568transcript/",
+     "Site": "https://www.amyporterfield.com/"
+    },
+    "4": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=67978458706",
+     "Página de captura": "https://gabbybernstein.com/challenge/2027-manifesting-challenge-pm/",
+     "Site": "https://gabbybernstein.com/"
+    },
+    "5": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=1722260561356011",
+     "Página de captura": "https://www.estrangement.com/row-registration-v1",
+     "Site": "https://www.estrangement.com/"
+    }
+   }
+  },
+  "1592608320": {
+   "aba": "27112026",
+   "alinhado": true,
+   "linhas": {
+    "0": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=104992918875764",
+     "Página de captura": "https://summitsforimpact.com/embodiment-summit/",
+     "Link de afiliação": "https://summitsforimpact.com/become-an-affiliate/",
+     "Site": "https://summitsforimpact.com/"
+    },
+    "1": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=395275243949098",
+     "Página de captura": "https://play.tonypolecastro.com/5-day-challenge/",
+     "Site": "https://tonypolecastro.com/"
+    },
+    "2": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&search_type=keyword_unordered&q=Eddy%20Miranda",
+     "Página de captura": "https://eddymiranda.com/masterclass",
+     "Site": "https://go.eddymiranda.com/"
+    }
+   }
+  },
+  "1862989250": {
+   "aba": "26112026",
+   "alinhado": true,
+   "linhas": {
+    "0": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=493067453880854",
+     "Página de captura": "https://realestaterevivalevents.com/cashflow-crisis/1/home",
+     "Site": "https://realestaterevivalevents.com/"
+    },
+    "1": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=494646234259595",
+     "Página de captura": "https://event.rementor.net/ai-uw-challenge-reg-2",
+     "Site": "https://rementor.net/"
+    },
+    "2": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=105960978229848",
+     "Página de captura": "https://join.managemoney101.com/tax-strategies",
+     "Site": "https://www.managemoney101.com/"
+    },
+    "3": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=162130887727985",
+     "Página de captura": "https://thebookkeepingchallenge.com/live-2",
+     "Site": "https://boomingbookkeeping.com/"
+    },
+    "4": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=580957701925059",
+     "Página de captura": "https://gotradeway.com/sp/challenge-special/",
+     "Site": "https://www.tradeway.com/"
+    },
+    "5": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=217922535699",
+     "Página de captura": "https://theequippingcompany.com/sales-page",
+     "Site": "https://theequippingcompany.com/"
+    },
+    "6": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=648814514972652",
+     "Página de captura": "https://vofirststeps.com/",
+     "Site": "https://greatvoice.com/"
+    },
+    "7": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=1080157292158994",
+     "Página de captura": "https://toritradez.com/masterclass",
+     "Site": "https://toritradez.com/"
+    }
+   }
+  },
+  "297605507": {
+   "aba": "25112026",
+   "alinhado": true,
+   "linhas": {
+    "0": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=117525988104912",
+     "Página de captura": "https://event.1percentclub.co/",
+     "Site": "https://1percentclub.co"
+    },
+    "1": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=822776394468253",
+     "Página de captura": "https://www.cashconfident.com/optin-641537151794928278963",
+     "Site": "https://www.cashconfident.com"
+    },
+    "2": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=1729199513777190",
+     "Página de captura": "https://www.theunconventionalweightlosscoach.com/",
+     "Site": "https://www.theunconventionalweightlosscoach.com"
+    },
+    "3": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=124748064250781",
+     "Página de captura": "https://www.victoriaosullivan.com.au/masterclass",
+     "Site": "https://www.victoriaosullivan.com.au"
+    },
+    "4": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=234815250016340",
+     "Página de captura": "https://www.collegeessayguy.com/how-to-create-a-not-basic-college-application-5-tips",
+     "Link de afiliação": "https://students.collegeessayguy.com/affiliate-terms-conditions",
+     "Site": "https://www.collegeessayguy.com"
+    },
+    "5": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=14719464771",
+     "Página de captura": "https://www.animationmentor.com/resources/animation-webinar-sign-up/",
+     "Link de afiliação": "https://www.animationmentor.com/affiliate-registration/",
+     "Site": "https://www.animationmentor.com"
+    },
+    "6": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=101509974797600",
+     "Página de captura": "https://www.kbawomensconference.com/kingdom63812899",
+     "Site": "https://www.tamaralowe.com"
+    },
+    "7": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=111159475216401",
+     "Página de captura": "https://www.investment-mastery.com/",
+     "Site": "https://www.investment-mastery.com"
+    },
+    "8": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=100432856493353",
+     "Página de captura": "https://trishwarecoaching.com/sold-out-content-challenge",
+     "Site": "https://trishwarecoaching.com"
+    },
+    "9": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=104881877619850",
+     "Página de captura": "https://join.thesalesgirls.com/registration-page",
+     "Site": "https://thesalesgirls.com"
+    },
+    "10": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=106145385841471",
+     "Página de captura": "https://freedomtimecoaching.com/burnout-to-freedom",
+     "Site": "https://freedomtimecoaching.com"
+    },
+    "11": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=966291233238929",
+     "Página de captura": "https://jillianminter.kit.com/580a931e3d",
+     "Site": "https://jillianminter.com"
+    }
+   }
+  },
+  "1906729644": {
+   "aba": "24112026",
+   "alinhado": true,
+   "linhas": {
+    "0": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=101682599250567",
+     "Página de captura": "https://www.paidadscoaching.com/challenge",
+     "Site": "https://paidadscoaching.com/"
+    },
+    "1": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=1667146020038475",
+     "Página de captura": "https://www.7figuredbusinessschool.com/challenge-optin-page",
+     "Site": "https://www.ericajordanthomas.com"
+    },
+    "2": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=160138760772181",
+     "Página de captura": "https://wealth.aspire4more.com/register-now",
+     "Site": "https://aspire4more.com"
+    },
+    "3": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=845735158876430",
+     "Página de captura": "https://authenticliving.com/taalc/",
+     "Site": "https://authenticliving.com/"
+    },
+    "4": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=2314077268839760",
+     "Página de captura": "https://channeljunkies.com/challenge-2",
+     "Site": "https://channeljunkies.com"
+    },
+    "5": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=1308319765701124",
+     "Página de captura": "https://www.aiagentbuilders.co/live-agent-build-2",
+     "Site": "https://www.aiagentbuilders.co"
+    },
+    "6": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=110134547444838",
+     "Página de captura": "https://tustaxespersonales.com/free-tax-preparation-course/",
+     "Site": "https://tustaxespersonales.com"
+    },
+    "7": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=1964889273748085",
+     "Página de captura": "https://instituteofchildpsychology.com/product/intro-to-play-therapy/",
+     "Site": "https://instituteofchildpsychology.com"
+    },
+    "8": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=109410030476062",
+     "Página de captura": "https://onlinecoachintensive.info/optin-yt",
+     "Site": "https://valerieelhurr.com/"
+    },
+    "9": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=391916477024",
+     "Página de captura": "https://leslievernick.com/workshop",
+     "Site": "https://leslievernick.com"
+    },
+    "10": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=436717363823850",
+     "Página de captura": "https://do.pausebreathwork.com/her-million-dollar-year",
+     "Link de afiliação": "https://partners.letspause.com/",
+     "Site": "https://pausebreathwork.com/"
+    }
+   }
+  },
+  "1622750462": {
+   "aba": "23112026",
+   "alinhado": true,
+   "linhas": {
+    "0": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=1433659043350652",
+     "Página de captura": "https://preaching.camp/",
+     "Site": "https://www.armacourses.com/"
+    },
+    "1": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=100284924710775",
+     "Página de captura": "https://agents.donnavaldes.com/insurance",
+     "Site": "https://donnavaldes.com/"
+    },
+    "2": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=1685914358361797",
+     "Página de captura": "https://limecreativedesign.com/the-piranha-method-free-live-webinar-%c2%b7-december-9/",
+     "Site": "https://limecreativedesign.com/"
+    },
+    "3": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=100169922975308",
+     "Página de captura": "https://24-7mindset.com/fb-registration-page---database",
+     "Site": "https://24-7mindset.com/"
+    },
+    "4": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=113962733801147",
+     "Página de captura": "https://live.taxliencode.com/fast-start-registration",
+     "Site": "https://taxliencode.com/"
+    },
+    "5": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=921893464347672",
+     "Página de captura": "https://us02web.zoom.us/webinar/register/WN_GczmbVh_RWGfUELjHsE_Jw",
+     "Site": "https://mpalma.com/"
+    },
+    "6": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=396754574143883",
+     "Página de captura": "https://www.davidbayermasterclass.com/mindset-month-registration_meta",
+     "Site": "https://davidbayer.com/"
+    },
+    "7": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=100621681608603",
+     "Página de captura": "https://halfsecondfaster.com/",
+     "Link de afiliação": "https://teamstallhigh.refersion.com/affiliate/registration",
+     "Site": "https://stallhigh.com/"
+    },
+    "8": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=792418567759280",
+     "Página de captura": "https://info.kiseki-institute.com/register",
+     "Site": "https://www.kiseki-institute.com/"
+    },
+    "9": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=178035532055451",
+     "Página de captura": "https://www.thewebinarexperience.com/tww-december",
+     "Site": "https://www.thewebinarexperience.com/"
+    },
+    "10": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=100299605545387",
+     "Página de captura": "https://woman.heatherblankenship.com/3-day-challenge",
+     "Site": "https://www.heatherblankenship.com/"
+    },
+    "11": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=900098749862574",
+     "Página de captura": "https://new.socialtapsystem.com/adult-children-of-alcoholics/",
+     "Link de afiliação": "https://landinghub.pesi.com/affiliateprogram",
+     "Site": "https://www.thesocialtap.org/"
+    },
+    "12": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=123209220765146",
+     "Página de captura": "https://webinar.ecarebehavioralinstitute.com/december-3rd-2026-webinar-a",
+     "Site": "https://www.ecarebehavioralinstitute.com/"
+    },
+    "13": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=518061925041438",
+     "Página de captura": "https://www.visafranchise.com/build-us-credit-webinar",
+     "Link de afiliação": "https://www.visafranchise.com/partner-program",
+     "Site": "https://www.visafranchise.com/"
+    },
+    "14": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=112926286966",
+     "Página de captura": "https://go.mdbusinessadvisors.com/2027-strategic-planning-workshop",
+     "Site": "https://mdbusinessadvisors.com/"
+    },
+    "15": {
+     "Biblioteca de anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=314213615536",
+     "Link de afiliação": "https://landinghub.pesi.com/affiliateprogram",
+     "Site": "https://www.pesi.com/"
+    }
+   }
+  },
+  "1230539660": {
+   "aba": "Low ticket",
+   "alinhado": true,
+   "linhas": {
+    "0": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=1191411640733240",
+     "Página de vendas": "https://mundodofio.com.br/amigurumi-para-bebes"
+    },
+    "1": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=782952794901749",
+     "Página de vendas": "https://mundopequenogenio.com.br/brinquedos-caseiros/"
+    },
+    "2": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=1410918588764430",
+     "Página de vendas": "https://hamabeads.acessoseguro.online"
+    },
+    "3": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=1328467207006586",
+     "Página de vendas": "https://planilhadescomplicada.online"
+    },
+    "4": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=1138521512675924",
+     "Página de vendas": "https://lanchinhosairfryer.online"
+    },
+    "5": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=1292915023910974",
+     "Página de vendas": "https://12floresdotempo.site"
+    },
+    "6": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=1342395615631833",
+     "Página de vendas": "https://ch.amigurumiclub.site"
+    },
+    "7": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=294148640934233",
+     "Página de vendas": "https://receitas150proteicaspobre.fernandaaraujo.com"
+    },
+    "8": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=257470374109985",
+     "Página de vendas": "https://lojinhanapontadolapis.com.br"
+    },
+    "9": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=108550775468031",
+     "Página de vendas": "https://nasaladapro.com.br"
+    },
+    "10": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=1171932599334530",
+     "Página de vendas": "https://karinatarefinhas.com.br"
+    },
+    "11": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=110672128714438",
+     "Página de vendas": "https://proflidianiflorencio.store"
+    },
+    "12": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=196092703588894",
+     "Página de vendas": "https://tioedyetiaanne.com.br"
+    },
+    "13": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=101185633028753",
+     "Página de vendas": "https://alfabetecaabc.com.br"
+    },
+    "14": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=1003656476172566",
+     "Página de vendas": "https://thesocialbre.com.br"
+    },
+    "15": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=1348046745051990",
+     "Página de vendas": "https://meusrecursospedagogicos.com.br"
+    },
+    "16": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=360214937895583",
+     "Página de vendas": "https://saraestudiodigital.com.br"
+    },
+    "17": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=122102547164010260",
+     "Página de vendas": "https://professorafernandavale.com"
+    },
+    "18": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=107265605182601",
+     "Página de vendas": "https://alfabetizandobaixinhos.com.br"
+    },
+    "19": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=110067078392196",
+     "Página de vendas": "https://www.infocursosbrasil.com.br/brinquedos-de-papel/"
+    }
+   }
+  },
+  "1306481448": {
+   "aba": "Natal (sazonal)",
+   "alinhado": true,
+   "linhas": {
+    "0": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=61590425318248",
+     "Página de vendas": "https://kit-natal-criativo-v2.vercel.app"
+    },
+    "1": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=61576530737298",
+     "Página de vendas": "https://conteudopraticoff.com"
+    },
+    "2": {
+     "Página de vendas": "https://atividadesdinamicas.life"
+    },
+    "3": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=61589869355745",
+     "Página de vendas": "https://minilivrinhos.lovable.app"
+    },
+    "4": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=61596550610139",
+     "Página de vendas": "https://missoes-do-faisca.pages.dev"
+    }
+   }
+  },
+  "379453340": {
+   "aba": "Coreano",
+   "alinhado": true,
+   "linhas": {
+    "0": {
+     "Biblioteca de Anúncios": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&media_type=all&search_type=page&view_all_page_id=837003542818622",
+     "Página de vendas": "https://mapa.fluentecomlegenda.com"
+    },
+    "1": {
+     "Página de vendas": "https://mapadocoreano.impultienda.ar"
+    },
+    "2": {
+     "Página de vendas": "https://atividadesboas.com.br/coreano"
+    },
+    "3": {
+     "Página de vendas": "https://clubedamateria.com.br/caligrafia-coreana-black"
+    },
+    "4": {
+     "Página de vendas": "https://universoparaosono.com.br/coreano-visual"
+    },
+    "5": {
+     "Página de vendas": "https://meucoreanovisual.vercel.app"
+    }
+   }
+  }
+ }
+}
