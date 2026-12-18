@@ -63,7 +63,7 @@ const raw=(data.table.rows||[]).map((r,ri)=>{
 const cells=r.c||[],fields={},urls={};
 cols.forEach((c,i)=>{const cell=cells[i];fields[c]=cellText(cell);const u=cellUrl(cell);if(u)urls[c]=u;if(!u){const fromText=findUrl(fields[c]);if(fromText)urls[c]=fromText}
 if(!urls[c]&&xl&&xl.linhas&&xl.linhas[String(ri)]&&xl.linhas[String(ri)][c])urls[c]=xl.linhas[String(ri)][c]});
-return {fields,urls};
+return {fields,urls,ri,gid:String(tab[1])};
 });
 if(source.tipo==='afiliacao'){
 const items=[];let section='';
@@ -72,14 +72,14 @@ const f=row.fields,name=firstFilled(f,['Produtor/Programa','Produtor']),link=Str
 const hasOther=['Nicho','Comissão','Regra do Google Ads','Busca no Google','Evento/Data','Aba de origem','Status'].some(k=>String(f[k]||'').trim());
 if(signup||link){
 if(!signup&&link) {/* gviz trouxe só o rótulo, sem URL */}
-items.push({tipo:source.tipo,tab:tab[0],nome:name||link,produtor:name,secao:section,secaoCurta:shortSection(section),signup,status:String(f.Status||'').trim(),fields:f,urls:row.urls});
+items.push({ri:row.ri,gid:row.gid,tipo:source.tipo,tab:tab[0],nome:name||link,produtor:name,secao:section,secaoCurta:shortSection(section),signup,status:String(f.Status||'').trim(),fields:f,urls:row.urls});
 }else if(name&&!hasOther&&isSectionTitle(name)){section=name}
 }
 return items;
 }
 return raw.filter(row=>firstFilled(row.fields,NAME_KEYS)).map(row=>{
 const f=row.fields,nome=firstFilled(f,NAME_KEYS);
-return {tipo:source.tipo,tab:tab[0],nome,produtor:f.Produtor||f.Anunciante||f['Produtor/Programa']||'',fields:f,urls:row.urls};
+return {ri:row.ri,gid:row.gid,tipo:source.tipo,tab:tab[0],nome,produtor:f.Produtor||f.Anunciante||f['Produtor/Programa']||'',fields:f,urls:row.urls};
 });
 }
 function readTab(source,tab){return new Promise((resolve,reject)=>{
@@ -119,7 +119,7 @@ if(current==='afiliacao'){const sorted=[...items].sort((a,b)=>sectionRank(a.seca
 list.innerHTML=items.map(card).join('');}
 function filter(v){current=v;buttons.forEach(b=>{const active=b.dataset.filter===v;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});updateTabs();render();}
 function filterFromHash(hash){const h=(hash||'').replace('#','');if(h==='lowticket'||h==='gringa'||h==='afiliacao')return h;return 'todos'}
-async function sync(){if(loading)return;if(window.MG&&window.MG.linksPromise){await window.MG.linksPromise}loading=true;status.textContent='Consultando Google Planilhas…';render();const jobs=sources.flatMap(s=>s.tabs.map(t=>({s,t})));const results=await Promise.allSettled(jobs.map(j=>readTab(j.s,j.t)));errors=[];const next=[];results.forEach((r,i)=>{if(r.status==='fulfilled')next.push(...r.value);else{errors.push(jobs[i].t[0]);next.push(...garimpos.filter(x=>x.tipo===jobs[i].s.tipo&&x.tab===jobs[i].t[0]));}});garimpos=next;loading=false;status.textContent=errors.length?'Falha ao atualizar: '+errors.join(', '):'Atualizado às '+new Date().toLocaleTimeString('pt-BR');render();}
+async function sync(){if(loading)return;if(window.MG&&window.MG.linksPromise){await window.MG.linksPromise}if(window.MG&&window.MG.paginasPromise){await window.MG.paginasPromise}loading=true;status.textContent='Consultando Google Planilhas…';render();const jobs=sources.flatMap(s=>s.tabs.map(t=>({s,t})));const results=await Promise.allSettled(jobs.map(j=>readTab(j.s,j.t)));errors=[];const next=[];results.forEach((r,i)=>{if(r.status==='fulfilled')next.push(...r.value);else{errors.push(jobs[i].t[0]);next.push(...garimpos.filter(x=>x.tipo===jobs[i].s.tipo&&x.tab===jobs[i].t[0]));}});garimpos=next;loading=false;updateTabs();status.textContent=errors.length?'Falha ao atualizar: '+errors.join(', '):'Atualizado às '+new Date().toLocaleTimeString('pt-BR');render();}
 
 window.MG=window.MG||{};
 function mgChart(id,extra){const M=window.MG,H=(M.hist||{})[id]||[];const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
@@ -139,14 +139,22 @@ vals.forEach((v,i)=>{if(v==null){flush();return}seg.push(X(i).toFixed(1)+','+Y(v
 vals.forEach((v,i)=>{if(v!=null)s+='<circle cx="'+X(i).toFixed(1)+'" cy="'+Y(v).toFixed(1)+'" r="4" fill="#ffbf57" stroke="#1b1229" stroke-width="1.5"><title>'+d_fmt(daysArr[i])+': '+v+' anúncios</title></circle>'});
 s+='</svg>';
 const last=known[known.length-1];
-const note=known.length<=2&&known.length>0?'<div class="chart-note">histórico começa em '+d_fmt(known[0].data)+'</div>':(!known.length?'<div class="chart-note">sem histórico ainda</div>':'');
+const note=known.length<=2&&known.length>0?'<div class="chart-note">histórico começa em '+d_fmt(known[0].data)+'</div>':(!known.length?'<div class="chart-note">sem histórico ainda · começa amanhã</div>':'');
 return '<div class="chartbox"><div class="chart-title">Anúncios ativos · últimos 25 dias</div>'+(last?'<div class="chart-today">'+Number(last.anuncios_ativos).toLocaleString('pt-BR')+' anúncios ativos'+(last.data===today?' hoje':' em '+d_fmt(last.data))+(last.criativos_distintos!=null?' · '+last.criativos_distintos+' criativos':'')+'</div>':'')+s+note+(extra||'')+'</div>'}
 function d_fmt(s){return s?s.slice(8,10)+'/'+s.slice(5,7):'—'}
 function mgFindOffer(x){const M=window.MG;if(!M.ofertas)return null;const lib=Object.entries(x.urls||{}).find(([k])=>/biblioteca/i.test(k));const m=lib&&String(lib[1]).match(/view_all_page_id=(\d+)/);
 if(m){const o=M.ofertas.find(o=>o.id==='fb-'+m[1]);if(o)return o}
 const dom=salesDomain(x);if(!dom)return null;return M.ofertas.find(o=>o.dominio&&(o.dominio===dom||o.dominio.endsWith('.'+dom)||dom.endsWith('.'+o.dominio)))||null}
-function sheetChart(x){const o=mgFindOffer(x);return o&&(window.MG.hist||{})[o.id]?mgChart(o.id):''}
-window.MG.linksPromise=fetch('data/planilha_links.json?_='+Date.now()).then(r=>r.ok?r.json():null).then(j=>{window.MG.links=(j&&j.abas)||{}}).catch(()=>{window.MG.links={}});
+function sheetChart(x){const M=window.MG,H=M.hist||{};
+const mapped=((M.paginas||{})[String(x.gid)]||{})[String(x.ri)];
+if(mapped)return mgChart(mapped);
+const lib=Object.entries(x.urls||{}).find(([k])=>/biblioteca/i.test(k));const m=lib&&String(lib[1]).match(/view_all_page_id=(\d+)/);
+if(m){const id='fb-'+m[1];if(H[id]||!mgFindOffer(x))return mgChart(id)}
+const o=mgFindOffer(x);return o&&H[o.id]?mgChart(o.id):''}
+window.MG.linksPromise=fetch('data/planilha_links.json?_='+Date.now()).then(r=>r.ok?r.json():null).then(j=>{window.MG.links=(j&&j.abas)||{};applyFontes(j&&j.fontes)}).catch(()=>{window.MG.links={}});
+window.MG.paginasPromise=fetch('data/planilha_paginas.json?_='+Date.now()).then(r=>r.ok?r.json():null).then(j=>{window.MG.paginas=(j&&j.linhas)||{}}).catch(()=>{window.MG.paginas={}});
+function applyFontes(fontes){if(!Array.isArray(fontes))return;for(const f of fontes){const src=sources.find(s=>s.id===f.id);if(!src||!Array.isArray(f.abas))continue;for(const t of f.abas){const gid=Number(t[1]);if(!gid||sources.some(s=>s.id===f.id&&s.tabs.some(x=>Number(x[1])===gid)))continue;const tipo=t[2]||src.tipo;let target=sources.find(s=>s.id===f.id&&s.tipo===tipo);if(!target){target={tipo,id:f.id,tabs:[]};sources.push(target)}target.tabs.push([String(t[0]),gid])}
+for(const s of sources){if(s.id!==f.id||s.tipo!=='gringa')continue;s.tabs.sort((a,b)=>{const d=x=>{const m=String(x[0]).match(/^(\d{2})\/(\d{2})\/(\d{4})$/);return m?m[3]+m[2]+m[1]:''};return d(b).localeCompare(d(a))})}}}
 buttons.forEach(b=>b.addEventListener('click',()=>filter(b.dataset.filter)));
 document.querySelectorAll('[data-target]').forEach(a=>a.addEventListener('click',()=>filter(a.dataset.target)));
 document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>filter(filterFromHash(a.hash))));
