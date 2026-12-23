@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T08:52:19-0300",
+ "atualizado_em": "2026-12-23T08:54:17-0300",
  "fuso": "America/Sao_Paulo",
  "ofertas": [
   {
@@ -1262,8 +1262,8 @@
   },
   {
    "id": "fb-1407695732416237",
-   "nome": "Mdantas",
-   "nicho": "religião",
+   "nome": "Dinâmicas do Reino — 100 Dinâmicas Bíblicas (Mdantas)",
+   "nicho": "Religião / Ministério Infantil",
    "idioma": "pt",
    "pais_origem": "",
    "preco": 14.9,
@@ -1280,19 +1280,19 @@
    "ads_ultimos_7d": 30,
    "primeira_vez_visto": "2026-12-23",
    "ultima_atualizacao": "2026-12-23",
-   "checkout": "",
+   "checkout": "Lowify",
    "order_bumps": null,
    "mercados_sugeridos": [
     "LATAM",
     "EUA",
     "Alemanha"
    ],
-   "motivo": "Passou nos filtros automáticos: 48 ativos, 30 criativos, preço BRL 14.9, nicho religião, educação.",
+   "motivo": "48 anúncios ativos / 30 criativos desde 20/12 (30 nos últimos 7 dias; saltou de 16 para 48 em 1 dia → recém-lançada e em forte escala). R$14,90 Kit Essencial (100 dinâmicas bíblicas em 5 apostilas PDF para 3–6 anos) + Kit Completo R$29,90 com 4 bônus (100 perguntas, 13 aulas EBD, 50 atividades, recursos visuais) e popup de upgrade do Completo por R$19,90 — 100% fazível com IA. 8 seguidores, faceless. Traduzível para LATAM (ES), EUA (EN) e Alemanha (DE).",
    "tags": [
     "Recente"
    ],
    "filtros_pendentes": [],
-   "origem": "automático"
+   "origem": "curadoria"
   },
   {
    "id": "fb-868720862990952",
