@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T08:56:51-0300",
+ "atualizado_em": "2026-12-25T08:58:10-0300",
  "fuso": "America/Sao_Paulo",
  "ofertas": [
   {
@@ -1326,40 +1326,6 @@
    "motivo": "Passou nos filtros automáticos: 215 ativos, 25 criativos, preço $ 14.99, nicho robótica/STEM, planners/produtividade.",
    "tags": [
     "Recente"
-   ],
-   "filtros_pendentes": [],
-   "origem": "automático"
-  },
-  {
-   "id": "fb-114780234925139",
-   "nome": "DramaBox-new drama&movies23",
-   "nicho": "atividades infantis",
-   "idioma": "en",
-   "pais_origem": "",
-   "preco": 14.0,
-   "moeda": "$",
-   "dominio": "play.google.com",
-   "url_pagina": "https://play.google.com/store/apps/details?id=com.storymatrix.drama",
-   "url_biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=page&view_all_page_id=114780234925139",
-   "pagina_fb": "DramaBox-new drama&movies23",
-   "pagina_fb_url": "https://www.facebook.com/100092370372133/",
-   "seguidores": 3550,
-   "anuncios_ativos": 7480,
-   "criativos_distintos": 29,
-   "inicio_mais_antigo": "2026-11-17",
-   "ads_ultimos_7d": 5,
-   "primeira_vez_visto": "2026-12-25",
-   "ultima_atualizacao": "2026-12-25",
-   "checkout": "",
-   "order_bumps": null,
-   "mercados_sugeridos": [
-    "Alemanha",
-    "LATAM",
-    "Europa (FR/IT)"
-   ],
-   "motivo": "Passou nos filtros automáticos: 7480 ativos, 29 criativos, preço $ 14.0, nicho atividades infantis, idiomas.",
-   "tags": [
-    "Sazonal"
    ],
    "filtros_pendentes": [],
    "origem": "automático"
