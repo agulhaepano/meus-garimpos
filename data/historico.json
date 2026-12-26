@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T08:58:10-0300",
+ "atualizado_em": "2026-12-26T08:55:17-0300",
  "historico": {
   "fb-102421131594782": [
    {
@@ -49,6 +49,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 327,
+    "criativos_distintos": 30
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 327,
     "criativos_distintos": 30
    }
@@ -103,6 +108,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 20,
     "criativos_distintos": 5
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 20,
+    "criativos_distintos": 5
    }
   ],
   "fb-671948206009244": [
@@ -154,6 +164,11 @@
    {
     "data": "2026-12-25",
     "anuncios_ativos": 69,
+    "criativos_distintos": 20
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 70,
     "criativos_distintos": 20
    }
   ],
@@ -207,6 +222,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 980,
     "criativos_distintos": 18
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 983,
+    "criativos_distintos": 17
    }
   ],
   "fb-111834815235948": [
@@ -257,6 +277,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 36,
+    "criativos_distintos": 24
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 36,
     "criativos_distintos": 24
    }
@@ -311,6 +336,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 26,
     "criativos_distintos": 6
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 26,
+    "criativos_distintos": 6
    }
   ],
   "fb-1500664896452496": [
@@ -363,6 +393,68 @@
     "data": "2026-12-25",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   }
+  ],
+  "fb-113003031754455": [
+   {
+    "data": "2026-12-13",
+    "anuncios_ativos": 885,
+    "criativos_distintos": 182
+   },
+   {
+    "data": "2026-12-14",
+    "anuncios_ativos": 906,
+    "criativos_distintos": 200
+   },
+   {
+    "data": "2026-12-15",
+    "anuncios_ativos": 1018,
+    "criativos_distintos": 189
+   },
+   {
+    "data": "2026-12-16",
+    "anuncios_ativos": 650,
+    "criativos_distintos": 134
+   },
+   {
+    "data": "2026-12-17",
+    "anuncios_ativos": 586,
+    "criativos_distintos": 29
+   },
+   {
+    "data": "2026-12-18",
+    "anuncios_ativos": 516,
+    "criativos_distintos": 25
+   },
+   {
+    "data": "2026-12-22",
+    "anuncios_ativos": 334,
+    "criativos_distintos": 28
+   },
+   {
+    "data": "2026-12-23",
+    "anuncios_ativos": 305,
+    "criativos_distintos": 28
+   },
+   {
+    "data": "2026-12-24",
+    "anuncios_ativos": 291,
+    "criativos_distintos": 28
+   },
+   {
+    "data": "2026-12-25",
+    "anuncios_ativos": 298,
+    "criativos_distintos": 29
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 211,
+    "criativos_distintos": 23
    }
   ],
   "fb-782952794901749": [
@@ -413,6 +505,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 66,
+    "criativos_distintos": 29
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 66,
     "criativos_distintos": 29
    }
@@ -467,6 +564,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 24,
     "criativos_distintos": 24
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 24,
+    "criativos_distintos": 24
    }
   ],
   "fb-1191411640733240": [
@@ -512,6 +614,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 157,
+    "criativos_distintos": 30
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 157,
     "criativos_distintos": 30
    }
@@ -561,6 +668,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 109,
     "criativos_distintos": 29
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 102,
+    "criativos_distintos": 30
    }
   ],
   "fb-1062756453588969": [
@@ -606,6 +718,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 45,
+    "criativos_distintos": 20
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 45,
     "criativos_distintos": 20
    }
@@ -655,6 +772,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 72,
     "criativos_distintos": 25
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 71,
+    "criativos_distintos": 25
    }
   ],
   "fb-761466187051521": [
@@ -701,6 +823,11 @@
    {
     "data": "2026-12-25",
     "anuncios_ativos": 29,
+    "criativos_distintos": 14
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 31,
     "criativos_distintos": 14
    }
   ],
@@ -749,6 +876,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 221,
     "criativos_distintos": 30
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 250,
+    "criativos_distintos": 30
    }
   ],
   "fb-1282575998279080": [
@@ -796,6 +928,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 708,
     "criativos_distintos": 30
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 770,
+    "criativos_distintos": 30
    }
   ],
   "fb-832762576593505": [
@@ -841,6 +978,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -890,6 +1032,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 99,
     "criativos_distintos": 29
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 102,
+    "criativos_distintos": 29
    }
   ],
   "fb-585466684661216": [
@@ -935,6 +1082,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -984,6 +1136,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 24,
     "criativos_distintos": 20
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 24,
+    "criativos_distintos": 20
    }
   ],
   "fb-1450799511453428": [
@@ -1031,6 +1188,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 23,
     "criativos_distintos": 22
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
    }
   ],
   "fb-1402799466259518": [
@@ -1078,6 +1240,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 14,
     "criativos_distintos": 14
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 38,
+    "criativos_distintos": 30
    }
   ],
   "fb-557352500802762": [
@@ -1123,6 +1290,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -1172,6 +1344,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 37,
     "criativos_distintos": 30
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 37,
+    "criativos_distintos": 30
    }
   ],
   "fb-1114336045105698": [
@@ -1217,6 +1394,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 25,
+    "criativos_distintos": 15
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 25,
     "criativos_distintos": 15
    }
@@ -1266,6 +1448,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 174,
     "criativos_distintos": 29
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 174,
+    "criativos_distintos": 29
    }
   ],
   "fb-1142642775596940": [
@@ -1308,6 +1495,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 70,
     "criativos_distintos": 28
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 70,
+    "criativos_distintos": 28
    }
   ],
   "fb-1140322199175320": [
@@ -1345,6 +1537,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 48,
     "criativos_distintos": 22
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 47,
+    "criativos_distintos": 21
    }
   ],
   "fb-1238116016041889": [
@@ -1382,6 +1579,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 235,
     "criativos_distintos": 29
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 235,
+    "criativos_distintos": 30
    }
   ],
   "fb-1463475696847033": [
@@ -1414,6 +1616,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 22,
     "criativos_distintos": 8
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 5,
+    "criativos_distintos": 5
    }
   ],
   "fb-814908161700532": [
@@ -1441,6 +1648,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 30,
     "criativos_distintos": 12
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 20,
+    "criativos_distintos": 10
    }
   ],
   "fb-618331851365940": [
@@ -1471,6 +1683,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 37,
+    "criativos_distintos": 24
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 37,
     "criativos_distintos": 24
    }
@@ -1505,6 +1722,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 13,
     "criativos_distintos": 11
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 12,
+    "criativos_distintos": 10
    }
   ],
   "fb-1072404955967252": [
@@ -1537,6 +1759,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 31,
     "criativos_distintos": 29
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 30,
+    "criativos_distintos": 30
    }
   ],
   "fb-102721839365151": [
@@ -1569,6 +1796,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 34,
     "criativos_distintos": 19
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 35,
+    "criativos_distintos": 20
    }
   ],
   "fb-104920809327877": [
@@ -1601,6 +1833,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 20,
     "criativos_distintos": 20
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 14,
+    "criativos_distintos": 14
    }
   ],
   "fb-754386154425715": [
@@ -1633,6 +1870,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 50,
     "criativos_distintos": 28
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 44,
+    "criativos_distintos": 27
    }
   ],
   "fb-1419109634626661": [
@@ -1655,6 +1897,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 30,
     "criativos_distintos": 14
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 37,
+    "criativos_distintos": 17
    }
   ],
   "fb-1407695732416237": [
@@ -1677,6 +1924,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 23,
     "criativos_distintos": 23
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 42,
+    "criativos_distintos": 30
    }
   ],
   "fb-868720862990952": [
@@ -1698,6 +1950,11 @@
    {
     "data": "2026-12-25",
     "anuncios_ativos": 215,
+    "criativos_distintos": 25
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 118,
     "criativos_distintos": 25
    }
   ],
@@ -1750,6 +2007,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
    }
   ],
   "fb-196997877512017": [
@@ -1777,6 +2039,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 14,
+    "criativos_distintos": 14
    }
   ],
   "fb-1380349355571203": [
@@ -1802,6 +2069,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -1831,6 +2103,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 13,
     "criativos_distintos": 7
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 13,
+    "criativos_distintos": 7
    }
   ],
   "fb-141352332569363": [
@@ -1858,6 +2135,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 40,
     "criativos_distintos": 25
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 42,
+    "criativos_distintos": 25
    }
   ],
   "fb-116053975121482": [
@@ -1883,6 +2165,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -1912,6 +2199,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 455,
     "criativos_distintos": 25
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 458,
+    "criativos_distintos": 25
    }
   ],
   "fb-362592387286": [
@@ -1937,6 +2229,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 3,
+    "criativos_distintos": 3
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 3,
     "criativos_distintos": 3
    }
@@ -1966,6 +2263,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 9,
     "criativos_distintos": 7
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 9,
+    "criativos_distintos": 7
    }
   ],
   "fb-282915761783958": [
@@ -1991,6 +2293,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 14,
+    "criativos_distintos": 12
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 14,
     "criativos_distintos": 12
    }
@@ -2020,6 +2327,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 106,
     "criativos_distintos": 26
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 106,
+    "criativos_distintos": 25
    }
   ],
   "fb-102701601109107": [
@@ -2047,6 +2359,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 9,
+    "criativos_distintos": 9
    }
   ],
   "fb-123895198258": [
@@ -2074,6 +2391,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 59,
     "criativos_distintos": 27
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 55,
+    "criativos_distintos": 27
    }
   ],
   "fb-121990546910": [
@@ -2099,6 +2421,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -2128,6 +2455,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 373,
     "criativos_distintos": 18
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 375,
+    "criativos_distintos": 19
    }
   ],
   "fb-8835114131": [
@@ -2154,6 +2486,11 @@
    {
     "data": "2026-12-25",
     "anuncios_ativos": 301,
+    "criativos_distintos": 26
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 287,
     "criativos_distintos": 26
    }
   ],
@@ -2182,6 +2519,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 7,
     "criativos_distintos": 7
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 11,
+    "criativos_distintos": 11
    }
   ],
   "fb-111783969059": [
@@ -2209,6 +2551,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 156,
     "criativos_distintos": 29
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 157,
+    "criativos_distintos": 28
    }
   ],
   "fb-193012332345": [
@@ -2234,6 +2581,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 168,
+    "criativos_distintos": 19
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 168,
     "criativos_distintos": 19
    }
@@ -2263,6 +2615,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 416,
     "criativos_distintos": 21
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 418,
+    "criativos_distintos": 21
    }
   ],
   "fb-67978458706": [
@@ -2290,6 +2647,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 890,
     "criativos_distintos": 17
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 959,
+    "criativos_distintos": 20
    }
   ],
   "fb-663968926972914": [
@@ -2317,6 +2679,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 48,
     "criativos_distintos": 18
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 36,
+    "criativos_distintos": 23
    }
   ],
   "fb-395275243949098": [
@@ -2342,6 +2709,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 13,
+    "criativos_distintos": 7
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 13,
     "criativos_distintos": 7
    }
@@ -2371,6 +2743,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 11,
     "criativos_distintos": 5
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 11,
+    "criativos_distintos": 5
    }
   ],
   "fb-494646234259595": [
@@ -2396,6 +2773,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 1,
+    "criativos_distintos": 1
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 1,
     "criativos_distintos": 1
    }
@@ -2425,6 +2807,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 32,
     "criativos_distintos": 23
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 32,
+    "criativos_distintos": 23
    }
   ],
   "fb-162130887727985": [
@@ -2450,6 +2837,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 131,
+    "criativos_distintos": 24
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 131,
     "criativos_distintos": 24
    }
@@ -2479,6 +2871,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 75,
     "criativos_distintos": 24
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 75,
+    "criativos_distintos": 24
    }
   ],
   "fb-648814514972652": [
@@ -2504,6 +2901,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 30,
+    "criativos_distintos": 28
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 30,
     "criativos_distintos": 28
    }
@@ -2533,6 +2935,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
    }
   ],
   "fb-580957701925059": [
@@ -2558,6 +2965,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 77,
+    "criativos_distintos": 13
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 77,
     "criativos_distintos": 13
    }
@@ -2587,6 +2999,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
    }
   ],
   "fb-1729199513777190": [
@@ -2612,6 +3029,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -2641,6 +3063,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 19,
+    "criativos_distintos": 19
    }
   ],
   "fb-234815250016340": [
@@ -2666,6 +3093,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 5,
+    "criativos_distintos": 5
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 5,
     "criativos_distintos": 5
    }
@@ -2695,6 +3127,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 141,
     "criativos_distintos": 28
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 141,
+    "criativos_distintos": 28
    }
   ],
   "fb-822776394468253": [
@@ -2720,6 +3157,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -2749,6 +3191,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 102,
     "criativos_distintos": 30
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 102,
+    "criativos_distintos": 30
    }
   ],
   "fb-14719464771": [
@@ -2776,6 +3223,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 190,
     "criativos_distintos": 23
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 191,
+    "criativos_distintos": 22
    }
   ],
   "fb-100432856493353": [
@@ -2801,6 +3253,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 58,
+    "criativos_distintos": 26
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 58,
     "criativos_distintos": 26
    }
@@ -2830,6 +3287,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 6,
     "criativos_distintos": 6
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 6,
+    "criativos_distintos": 6
    }
   ],
   "fb-106145385841471": [
@@ -2855,6 +3317,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 6,
+    "criativos_distintos": 6
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 6,
     "criativos_distintos": 6
    }
@@ -2884,6 +3351,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 42,
     "criativos_distintos": 28
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 42,
+    "criativos_distintos": 29
    }
   ],
   "fb-966291233238929": [
@@ -2911,6 +3383,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 11,
     "criativos_distintos": 11
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 10,
+    "criativos_distintos": 10
    }
   ],
   "fb-101682599250567": [
@@ -2936,6 +3413,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 7,
+    "criativos_distintos": 7
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 7,
     "criativos_distintos": 7
    }
@@ -2965,6 +3447,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 16,
     "criativos_distintos": 8
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 16,
+    "criativos_distintos": 8
    }
   ],
   "fb-2314077268839760": [
@@ -2992,6 +3479,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 2,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 17,
+    "criativos_distintos": 17
    }
   ],
   "fb-1667146020038475": [
@@ -3017,6 +3509,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 46,
+    "criativos_distintos": 16
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 46,
     "criativos_distintos": 16
    }
@@ -3046,6 +3543,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 10,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 10,
+    "criativos_distintos": 0
    }
   ],
   "fb-160138760772181": [
@@ -3073,6 +3575,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 327,
     "criativos_distintos": 22
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 325,
+    "criativos_distintos": 23
    }
   ],
   "fb-1964889273748085": [
@@ -3098,6 +3605,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 2,
+    "criativos_distintos": 2
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 2,
     "criativos_distintos": 2
    }
@@ -3127,6 +3639,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 12,
     "criativos_distintos": 6
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 12,
+    "criativos_distintos": 6
    }
   ],
   "fb-110134547444838": [
@@ -3154,6 +3671,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 57,
     "criativos_distintos": 14
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 62,
+    "criativos_distintos": 13
    }
   ],
   "fb-391916477024": [
@@ -3181,6 +3703,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 4,
     "criativos_distintos": 4
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 6,
+    "criativos_distintos": 4
    }
   ],
   "fb-436717363823850": [
@@ -3206,6 +3733,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 21,
+    "criativos_distintos": 9
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 21,
     "criativos_distintos": 9
    }
@@ -3235,6 +3767,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
    }
   ],
   "fb-100284924710775": [
@@ -3260,6 +3797,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -3289,6 +3831,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 718,
     "criativos_distintos": 25
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 772,
+    "criativos_distintos": 26
    }
   ],
   "fb-1685914358361797": [
@@ -3316,6 +3863,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 117,
     "criativos_distintos": 23
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 115,
+    "criativos_distintos": 23
    }
   ],
   "fb-396754574143883": [
@@ -3341,6 +3893,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -3370,6 +3927,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 60,
     "criativos_distintos": 30
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 60,
+    "criativos_distintos": 30
    }
   ],
   "fb-921893464347672": [
@@ -3395,6 +3957,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 17,
+    "criativos_distintos": 7
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 17,
     "criativos_distintos": 7
    }
@@ -3424,6 +3991,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 30,
     "criativos_distintos": 16
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 24,
+    "criativos_distintos": 16
    }
   ],
   "fb-792418567759280": [
@@ -3449,6 +4021,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 22,
+    "criativos_distintos": 16
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 22,
     "criativos_distintos": 16
    }
@@ -3478,6 +4055,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 12,
     "criativos_distintos": 12
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 12,
+    "criativos_distintos": 12
    }
   ],
   "fb-100621681608603": [
@@ -3503,6 +4085,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 77,
+    "criativos_distintos": 22
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 77,
     "criativos_distintos": 22
    }
@@ -3532,6 +4119,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 47,
     "criativos_distintos": 23
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 46,
+    "criativos_distintos": 22
    }
   ],
   "fb-123209220765146": [
@@ -3559,6 +4151,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 317,
     "criativos_distintos": 24
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 245,
+    "criativos_distintos": 26
    }
   ],
   "fb-314213615536": [
@@ -3584,6 +4181,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 24,
+    "criativos_distintos": 22
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 24,
     "criativos_distintos": 22
    }
@@ -3613,6 +4215,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 70,
     "criativos_distintos": 24
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 70,
+    "criativos_distintos": 24
    }
   ],
   "fb-103992786357969": [
@@ -3640,6 +4247,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 115,
     "criativos_distintos": 23
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 101,
+    "criativos_distintos": 27
    }
   ],
   "fb-518061925041438": [
@@ -3665,6 +4277,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 40,
+    "criativos_distintos": 21
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 40,
     "criativos_distintos": 21
    }
@@ -3694,6 +4311,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
    }
   ],
   "fb-1644149262542868": [
@@ -3721,6 +4343,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 17,
     "criativos_distintos": 10
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 17,
+    "criativos_distintos": 11
    }
   ],
   "fb-433670310064483": [
@@ -3746,6 +4373,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -3775,6 +4407,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 38,
     "criativos_distintos": 16
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 38,
+    "criativos_distintos": 16
    }
   ],
   "fb-228962817445873": [
@@ -3800,6 +4437,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -3829,6 +4471,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
    }
   ],
   "fb-1109247922554327": [
@@ -3854,6 +4501,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 17,
+    "criativos_distintos": 3
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 17,
     "criativos_distintos": 3
    }
@@ -3883,6 +4535,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
    }
   ],
   "fb-726282547396228": [
@@ -3910,6 +4567,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 228,
     "criativos_distintos": 25
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 231,
+    "criativos_distintos": 26
    }
   ],
   "fb-185910964920980": [
@@ -3936,6 +4598,11 @@
    {
     "data": "2026-12-25",
     "anuncios_ativos": 18,
+    "criativos_distintos": 17
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 17,
     "criativos_distintos": 17
    }
   ],
@@ -3964,6 +4631,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 18,
     "criativos_distintos": 12
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 19,
+    "criativos_distintos": 13
    }
   ],
   "fb-19975077227": [
@@ -3989,6 +4661,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 34,
+    "criativos_distintos": 19
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 34,
     "criativos_distintos": 19
    }
@@ -4018,6 +4695,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
    }
   ],
   "fb-183706597004": [
@@ -4043,6 +4725,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -4072,6 +4759,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 20,
     "criativos_distintos": 4
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 20,
+    "criativos_distintos": 4
    }
   ],
   "fb-222807667729660": [
@@ -4099,6 +4791,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 6,
+    "criativos_distintos": 6
    }
   ],
   "fb-1410918588764430": [
@@ -4126,6 +4823,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 6,
     "criativos_distintos": 5
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
    }
   ],
   "fb-336725036495949": [
@@ -4151,6 +4853,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 40,
+    "criativos_distintos": 30
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 40,
     "criativos_distintos": 30
    }
@@ -4180,6 +4887,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 59,
     "criativos_distintos": 9
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 59,
+    "criativos_distintos": 7
    }
   ],
   "fb-1292915023910974": [
@@ -4205,6 +4917,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 17,
+    "criativos_distintos": 17
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 17,
     "criativos_distintos": 17
    }
@@ -4234,6 +4951,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 23,
     "criativos_distintos": 9
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 23,
+    "criativos_distintos": 9
    }
   ],
   "fb-1342395615631833": [
@@ -4261,6 +4983,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 25,
     "criativos_distintos": 25
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 16,
+    "criativos_distintos": 16
    }
   ],
   "fb-1138521512675924": [
@@ -4286,6 +5013,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 104,
+    "criativos_distintos": 27
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 104,
     "criativos_distintos": 27
    }
@@ -4315,6 +5047,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 20,
     "criativos_distintos": 18
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 20,
+    "criativos_distintos": 19
    }
   ],
   "fb-257470374109985": [
@@ -4342,6 +5079,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 60,
     "criativos_distintos": 22
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 60,
+    "criativos_distintos": 21
    }
   ],
   "fb-196092703588894": [
@@ -4369,6 +5111,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 6,
     "criativos_distintos": 6
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 41,
+    "criativos_distintos": 30
    }
   ],
   "fb-101185633028753": [
@@ -4396,6 +5143,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 12,
     "criativos_distintos": 12
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 9,
+    "criativos_distintos": 9
    }
   ],
   "fb-108550775468031": [
@@ -4421,6 +5173,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 46,
+    "criativos_distintos": 22
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 46,
     "criativos_distintos": 22
    }
@@ -4450,6 +5207,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 25,
     "criativos_distintos": 25
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 30,
+    "criativos_distintos": 29
    }
   ],
   "fb-110672128714438": [
@@ -4477,6 +5239,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 51,
     "criativos_distintos": 14
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 53,
+    "criativos_distintos": 15
    }
   ],
   "fb-1348046745051990": [
@@ -4502,6 +5269,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 9,
+    "criativos_distintos": 3
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 9,
     "criativos_distintos": 3
    }
@@ -4531,6 +5303,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 36,
     "criativos_distintos": 24
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 36,
+    "criativos_distintos": 24
    }
   ],
   "fb-111865180600385": [
@@ -4556,6 +5333,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -4585,6 +5367,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 697,
     "criativos_distintos": 23
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 697,
+    "criativos_distintos": 23
    }
   ],
   "fb-1434286196443430": [
@@ -4610,6 +5397,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 20,
+    "criativos_distintos": 12
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 20,
     "criativos_distintos": 12
    }
@@ -4639,6 +5431,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
    }
   ],
   "fb-122102547164010260": [
@@ -4664,6 +5461,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -4693,6 +5495,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 5,
     "criativos_distintos": 5
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 5,
+    "criativos_distintos": 5
    }
   ],
   "fb-1077615898769041": [
@@ -4718,6 +5525,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -4747,6 +5559,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 6,
     "criativos_distintos": 4
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 4,
+    "criativos_distintos": 2
    }
   ],
   "fb-1064034646803576": [
@@ -4774,6 +5591,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 18,
     "criativos_distintos": 16
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
    }
   ],
   "fb-977318502140433": [
@@ -4799,6 +5621,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 0,
+    "criativos_distintos": 0
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 0,
     "criativos_distintos": 0
    }
@@ -4828,6 +5655,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 3,
     "criativos_distintos": 3
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 7,
+    "criativos_distintos": 5
    }
   ],
   "fb-1388320491037178": [
@@ -4853,6 +5685,11 @@
    },
    {
     "data": "2026-12-25",
+    "anuncios_ativos": 3,
+    "criativos_distintos": 3
+   },
+   {
+    "data": "2026-12-26",
     "anuncios_ativos": 3,
     "criativos_distintos": 3
    }
@@ -4882,6 +5719,11 @@
     "data": "2026-12-25",
     "anuncios_ativos": 57,
     "criativos_distintos": 30
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 59,
+    "criativos_distintos": 30
    }
   ],
   "fb-107265605182601": [
@@ -4908,6 +5750,11 @@
    {
     "data": "2026-12-25",
     "anuncios_ativos": 31,
+    "criativos_distintos": 24
+   },
+   {
+    "data": "2026-12-26",
+    "anuncios_ativos": 32,
     "criativos_distintos": 24
    }
   ]
